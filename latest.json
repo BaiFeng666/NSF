@@ -1,24 +1,24 @@
 {
-    "version":  "0.1.19",
-    "tag":  "v0.1.19",
+    "version":  "0.1.20",
+    "tag":  "v0.1.20",
     "date":  "2026-12-01",
-    "notes":  "## 更新方式\n\n本版启用全新的游戏内更新系统。0.1.17 及更早的版本需要从官网重新下载 Windows 程序 ZIP 或安卓 APK。首次启动新版时，请在游戏内下载约 1.8 GB 的资源。后续更新只下载所需的变更文件，无需每次重下全部内容。\n\n## 新内容\n\n- 新增服装系统。\n- 新增卡卡西、卡卡西（双神威）、鸣人（四尾）、鸣人（尾兽玉，瞬时觉醒）、鸣人（仙法，瞬时觉醒）、佐助（鹰）和佐助（五影会谈）。\n- 鼬新增忍术「分身大爆破」，并调整三招的摇杆方向。手柄按住下方向并输入 Y → B 发动分身大爆破。上方向为豪火球，摇杆居中为天照。\n\n## 修复与优化\n\n- 修复黄芪撞到空中敌人时的异常。\n- 修复奥义替身效果与夜凯奥义结束状态。\n- 优化联机同步包和粒子特效渲染性能。\n- 修复其他若干问题。",
+    "notes":  "## 修复\n\n- 修复神罗天征的命中判定。\n- 修复部分角色的碎衣异常。\n- 修复选人界面切换奥义的问题。\n- 修复开启 MSAA 时的渲染问题。\n- 修复卡卡西奥义的部分渲染效果及写轮眼类型。\n\n## 画面更新\n\n- 奥义演出新增环境光、方向光和亮色描边。\n- 阳光下新增屏幕空间丁达尔光束效果。",
     "zip":  {
-                "name":  "NarutoStormFierce-0.1.19-win64.zip",
-                "size":  70992616,
-                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.19/NarutoStormFierce-0.1.19-win64.zip"
+                "name":  "NarutoStormFierce-0.1.20-win64.zip",
+                "size":  71021885,
+                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.20/NarutoStormFierce-0.1.20-win64.zip"
             },
     "android":  {
-                    "version":  "0.1.19",
-                    "name":  "NarutoStormFierce-0.1.19-android.apk",
-                    "size":  70667439,
-                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.19/NarutoStormFierce-0.1.19-android.apk",
+                    "version":  "0.1.20",
+                    "name":  "NarutoStormFierce-0.1.20-android.apk",
+                    "size":  70714439,
+                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.20/NarutoStormFierce-0.1.20-android.apk",
                     "date":  "2026-12-01"
                 },
-    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v0.1.19",
+    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v0.1.20",
     "update":  {
-                   "windows":  "0.1.19",
-                   "android":  "0.1.19"
+                   "windows":  "0.1.20",
+                   "android":  "0.1.20"
                },
     "mirrors":  [
                     "dl.narutofierce.top",
