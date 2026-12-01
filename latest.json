@@ -1,19 +1,31 @@
 {
-    "version":  "0.1.17",
-    "tag":  "v0.1.17",
-    "date":  "2026-11-26",
-    "notes":  "## 全新机制\n\n- **精准防御**：在攻击命中前约 30 毫秒内按下防御，可触发精准防御。时机要求很高。成功后可反弹普通飞行道具、打消远程奥义起手，或使近身攻击的对手陷入僵直。\n\n## 新增忍者\n\n- 宇智波鼬\n- 疯狂阿凯（瞬时觉醒）\n- 疯狂阿凯（死门）\n- 疾风传小李（瞬时觉醒）\n- 疾风传鹿丸\n- 疾风传志乃（瞬时觉醒，虫子可吸收对手的查克拉）\n- 疾风传牙\n- 香磷\n\n## 新增舞台\n\n- 妙木山\n- 云雷峡\n- 「晓」的根据地\n- 木叶之森（白天）\n\n## 系统与界面\n\n- 新增增益效果（Buff）显示与字幕系统。\n- 重构战斗界面和选人页面。\n- 重构黄芪机制。\n- 新增可选奥义系统，部分忍者可从多个奥义中选择。\n- 更换当身成功的音效。\n\n## 修复与优化\n\n- 修复空中秒破、深渊舞台无法进入、斑的须佐能乎特效异常。\n- 修复查克拉冲刺追踪、奥义过程中受击，以及忍者冲刺与手里剑的交互逻辑。\n- 提升人机的战斗能力，优化按键预约和多项特效的渲染性能。\n- 修复其他若干问题。\r\n",
+    "version":  "0.1.18",
+    "tag":  "v0.1.18",
+    "date":  "2026-12-01",
+    "notes":  "## 更新方式\n\n本版启用全新的游戏内更新系统。0.1.17 及更早的版本需要从官网重新下载 Windows 程序 ZIP 或安卓 APK。首次启动新版时，请在游戏内下载约 1.8 GB 的资源。后续更新只下载所需的变更文件，无需每次重下全部内容。\n\n## 新内容\n\n- 新增服装系统。\n- 新增卡卡西、卡卡西（双神威）、鸣人（四尾）、鸣人（尾兽玉，瞬时觉醒）、鸣人（仙法，瞬时觉醒）、佐助（鹰）和佐助（五影会谈）。\n- 鼬新增忍术「分身大爆破」，并调整三招的摇杆方向。手柄按住下方向并输入 Y → B 发动分身大爆破。上方向为豪火球，摇杆居中为天照。\n\n## 修复与优化\n\n- 修复黄芪撞到空中敌人时的异常。\n- 修复奥义替身效果与夜凯奥义结束状态。\n- 优化联机同步包和粒子特效渲染性能。\n- 修复其他若干问题。",
     "zip":  {
-                "name":  "NarutoStormFierce-0.1.17-win64.zip",
-                "size":  1221167075,
-                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.17/NarutoStormFierce-0.1.17-win64.zip"
+                "name":  "NarutoStormFierce-0.1.18-win64.zip",
+                "size":  70986449,
+                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.18/NarutoStormFierce-0.1.18-win64.zip"
             },
     "android":  {
-                    "version":  "0.1.17",
-                    "name":  "NarutoStormFierce-0.1.17-android.apk",
-                    "size":  1494798599,
-                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.17/NarutoStormFierce-0.1.17-android.apk",
-                    "date":  "2026-11-26"
+                    "version":  "0.1.18",
+                    "name":  "NarutoStormFierce-0.1.18-android.apk",
+                    "size":  70656571,
+                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.18/NarutoStormFierce-0.1.18-android.apk",
+                    "date":  "2026-12-01"
                 },
-    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v0.1.17"
+    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v0.1.18",
+    "update":  {
+                   "windows":  "0.1.18",
+                   "android":  "0.1.18"
+               },
+    "mirrors":  [
+                    "dl.narutofierce.top",
+                    "gh-proxy.com",
+                    "gh.monlor.com",
+                    "fastgit.cc",
+                    "cdn.akaere.online",
+                    "ghfast.top"
+                ]
 }

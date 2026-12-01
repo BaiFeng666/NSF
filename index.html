@@ -291,7 +291,7 @@
         <div class="card feature reveal">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/><path d="M3.27 6.96L12 12.01l8.73-5.05M12 22.08V12"/></svg></div>
           <h3>PC 与安卓都能玩</h3>
-          <p>电脑上用键盘或手柄，手机上用触屏虚拟手柄。PC 支持增量更新，安卓下载新版 APK 覆盖安装。</p>
+          <p>电脑上用键盘或手柄，手机上用触屏虚拟手柄。两端都在游戏内下载内容和更新，只下载有变化的部分。</p>
         </div>
         <div class="card feature reveal">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
@@ -473,8 +473,8 @@
           <h3>PC 安装与更新</h3>
           <ol>
             <li>下载 ZIP 后<b>完整解压</b>到普通文件夹。</li>
-            <li>双击 <code>NarutoStormFierce.exe</code> 启动游戏。</li>
-            <li>启动时自动检查版本，点「<b>立即更新</b>」下载、校验并重启。相邻版本优先使用增量补丁。</li>
+            <li>双击 <code>NarutoStormFierce.exe</code> 启动游戏。首次打开会在游戏内下载约 <b>1.8 GB</b> 内容，下完直接进入主菜单。</li>
+            <li>有新版本时游戏内会提示，点「<b>立即更新</b>」只下载变化部分，校验后自动重启。</li>
           </ol>
           <div class="sys">
             <div>Windows 10 / 11 64 位</div>
@@ -486,8 +486,8 @@
           <h3>安卓安装与更新</h3>
           <ol>
             <li>下载 APK，按系统提示允许浏览器安装应用。</li>
-            <li>安装后横屏启动，使用触屏虚拟手柄游玩。</li>
-            <li>游戏提示新版本时，点「<b>下载新版</b>」下载完整 APK，直接覆盖安装即可。</li>
+            <li>安装后横屏启动。首次打开会在游戏内下载约 <b>1.8 GB</b> 内容，建议连接 Wi-Fi。</li>
+            <li>有新版本时游戏内会提示，点「<b>立即更新</b>」下载后按系统提示允许安装，装好从桌面重新打开。</li>
           </ol>
           <div class="sys">
             <div>Android 8.0 及以上 · ARM64 设备</div>
@@ -552,7 +552,7 @@
   } else { els.forEach(function (el) { el.classList.add("in"); }); }
 
   // 与更新器 NSFUpdater.cs 的 DefaultMirrors 保持一致：前缀式镜像 https://<域名>/<原始下载地址>
-  var MIRRORS = ["gh-proxy.com", "gh.monlor.com", "fastgit.cc", "cdn.akaere.online", "tvv.tw", "ghproxy.imciel.com", "ghfast.top"];
+  var MIRRORS = ["dl.narutofierce.top", "gh-proxy.com", "gh.monlor.com", "fastgit.cc", "cdn.akaere.online", "tvv.tw", "ghproxy.imciel.com", "ghfast.top"];
   function renderMirrors(url, panelId, listId) {
     if (!url || url.indexOf("https://github.com/") !== 0) return;
     $(listId).innerHTML = MIRRORS.map(function (m, i) {
