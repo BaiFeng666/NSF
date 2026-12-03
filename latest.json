@@ -1,24 +1,24 @@
 {
-    "version":  "0.1.23",
-    "tag":  "v0.1.23",
+    "version":  "0.1.24",
+    "tag":  "v0.1.24",
     "date":  "2026-12-03",
-    "notes":  "- 修复正式版部分特效的几何索引读取异常。\n",
+    "notes":  "- 新增日向雏田（疾风传），可发动瞬间觉醒\n- 新增天天（疾风传）\n- 新增旗木卡卡西（少年时期）\n- 新增宇智波带土（少年时期）\n- 新增二位柚木斗\n- 新增枸橘矢仓\n- 新增老紫\n- 新增汉\n- 重做主菜单、选人、选舞台和加载界面，支持浅色与深色主题切换\n- 选人界面改用大头像分页布局，优化跨页光标移动和随机选人流程\n- 优化宽屏和窄屏的战斗视野，战斗 HUD 适配屏幕安全区\n- 画面设置新增 FPS 显示开关，可在右上角查看帧率\n- 完善巨大化觉醒的落脚、命中停顿、镜头和查克拉特效表现\n- 优化投技与特效的加载和播放，减少首次触发投技时的卡顿\n- 修复训练场快捷重置后镜头抖动和残留空连镜头的问题，优化重置后的画面过渡\n- 修复部分角色换装后的演出模型、默认服装预览和模型配色异常\n- 修复部分招式的特效与动作镜头表现\r\n",
     "zip":  {
-                "name":  "NarutoStormFierce-0.1.23-win64.zip",
-                "size":  72013224,
-                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.23/NarutoStormFierce-0.1.23-win64.zip"
+                "name":  "NarutoStormFierce-0.1.24-win64.zip",
+                "size":  72969042,
+                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.24/NarutoStormFierce-0.1.24-win64.zip"
             },
     "android":  {
-                    "version":  "0.1.23",
-                    "name":  "NarutoStormFierce-0.1.23-android.apk",
-                    "size":  71817377,
-                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.23/NarutoStormFierce-0.1.23-android.apk",
+                    "version":  "0.1.24",
+                    "name":  "NarutoStormFierce-0.1.24-android.apk",
+                    "size":  72833919,
+                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.24/NarutoStormFierce-0.1.24-android.apk",
                     "date":  "2026-12-03"
                 },
-    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v0.1.23",
+    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v0.1.24",
     "update":  {
-                   "windows":  "0.1.23",
-                   "android":  "0.1.23"
+                   "windows":  "0.1.24",
+                   "android":  "0.1.24"
                },
     "mirrors":  [
                     "dl.narutofierce.top",
