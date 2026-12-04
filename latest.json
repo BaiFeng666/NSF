@@ -1,24 +1,24 @@
 {
-    "version":  "0.1.25",
-    "tag":  "v0.1.25",
+    "version":  "0.1.26",
+    "tag":  "v0.1.26",
     "date":  "2026-12-04",
-    "notes":  "- 新增排名对战，开放积分匹配、段位、全服排行榜和最近 20 局战绩\n- 排位从 1000 分开始，首局起计入排行榜，无需打定级赛\n- 人机对战新增让步设置，可调整双方的强弱差距\n- 重做表情轮盘和表情气泡，支持拖动装配表情\n- 优化选人界面的头像排列和队伍栏，新增鼠标及触屏确认按钮，并标记支持瞬间觉醒的角色\n- 优化联机列表的加载提示，读取失败时可以点击重试\n\n- 新增漩涡鸣人（九喇嘛连结）\n- 新增宇智波佐助（永远万花筒写轮眼）\n- 新增阿飞\n- 新增阿飞（忍界大战），支持瞬间觉醒\n- 新增干柿鬼鲛，包含两套奥义\n- 新增飞段\n- 新增重吾，支持瞬间觉醒\n- 新增鬼灯水月，支持瞬间觉醒\n- 新增手鞠\n- 新增雷影·艾，支持瞬间觉醒\n- 新增土影·大轩\n- 新增懒\n- 香菱新增瞬间觉醒，觉醒期间持续恢复生命\n\n- 宁次的回天和白面具阿飞的团扇攻击可反弹符合条件的飞行道具\n- 白面具阿飞虚化成功时新增奖励，以及慢放和写轮眼提示\n- 修复精防弹刀后的后撤与输入锁定问题\n- 修复连段换人可被道具打断的问题\n- 修复妙木山开场时黄水区域的越界问题\n- 修复部分觉醒忍术串音，以及二位柚木斗蓝火、觉醒尾焰和安卓烟尘的显示异常\n- 修复部分奥义收尾的朝向、演出受击判定及角色配件显示问题\r\n",
+    "notes":  "- 赛前可为每名队员选择两项普通忍术，援护也使用该队员的忍术配置\n- 调整换人和援护的槽位消耗与恢复为4的机制，修正援护出场高度和忍术发动时机\n- 修复换人摇杆输入及连段方向判定，换下的队长可以继续完成已经预约的连段动作\n- 修正替身术的按键判定窗口\n- 修复飞段觉醒后的咒圈、圈内充能及左右特殊技\n- 修复疾风传雏田奥义中部分模型缺失，以及部分角色觉醒配色显示异常\n- 修复部分忍术和奥义的动作配合、镜头同步与模型显示问题\n- 修复烟尘、透明特效、粒子拖尾及部分演出滤镜的渲染问题\n- 退出对战时采用分镜式转场，缩短返回菜单的等待\n- 改善联机开战前的地址交换与测速，地址交换失败时，最多等待 30 秒后将本局判为无效\r\n",
     "zip":  {
-                "name":  "NarutoStormFierce-0.1.25-win64.zip",
-                "size":  74252107,
-                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.25/NarutoStormFierce-0.1.25-win64.zip"
+                "name":  "NarutoStormFierce-0.1.26-win64.zip",
+                "size":  74319066,
+                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.26/NarutoStormFierce-0.1.26-win64.zip"
             },
     "android":  {
-                    "version":  "0.1.25",
-                    "name":  "NarutoStormFierce-0.1.25-android.apk",
-                    "size":  74269845,
-                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.25/NarutoStormFierce-0.1.25-android.apk",
+                    "version":  "0.1.26",
+                    "name":  "NarutoStormFierce-0.1.26-android.apk",
+                    "size":  74354809,
+                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.26/NarutoStormFierce-0.1.26-android.apk",
                     "date":  "2026-12-04"
                 },
-    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v0.1.25",
+    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v0.1.26",
     "update":  {
-                   "windows":  "0.1.25",
-                   "android":  "0.1.25"
+                   "windows":  "0.1.26",
+                   "android":  "0.1.26"
                },
     "mirrors":  [
                     "dl.narutofierce.top",
