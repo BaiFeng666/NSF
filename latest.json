@@ -1,24 +1,24 @@
 {
-    "version":  "0.1.29",
-    "tag":  "v0.1.29",
-    "date":  "2026-12-05",
-    "notes":  "- 新增千手柱间\n- 新增千手扉间\n- 新增猿飞日斩\n- 新增纲手\n- 新增我爱罗\n- 新增我爱罗（五影会谈）\n- 新增我爱罗（忍界大战）\n\n- 千手扉间加入瞬间觉醒\n- 三船加入瞬间觉醒\n- 少年卡卡西加入瞬间觉醒\n- 我爱罗（五影会谈）加入瞬间觉醒\n- 我爱罗（忍界大战）加入瞬间觉醒\n\n- 疾风传小樱和纲手新增可恢复血量白条\n- 调整香菱瞬觉回血\n- 优化白面具阿飞的虚化演出\n- 调整换人和援护规则\n- 同队选人新增角色互斥规则\n- 改善联机摇杆同步，联机双方需更新到本版\n- 修复对手提前离开导致结算卡住或误判无效的问题\n- 优化首次选人预览\n- 补齐选人和 VS 界面的附属特效\n- 修复部分投技和连段演出的摆位\n- 修复部分命中特效的朝向和附着\n- 修复九喇嘛披风火纹显示问题\r\n",
+    "version":  "0.1.30",
+    "tag":  "v0.1.30",
+    "date":  "2026-12-06",
+    "notes":  "- 修复切人延迟 bug\n- 新增角都，可选 3 套服装\n- 新增迪达拉，可选 5 套服装\n- 新增新手触屏按键模式，可切换按键文字提示\n- 设置中新增「回放记录」，自动录像暂未开启\n- 联机房间移除「强制中继」选项\n\n- 精准防御现在仅反弹符合条件的飞行物\n- 提高部分瞬间觉醒的查克拉上限消耗\n- 调整连段换人的追击判定和队长交接\n- 修正援护退场动作和待命援护的命中停顿\n- 修复忍术取消后的方向跳判定\n- 修复换局期间方向跳仍可派生手里剑的问题\n\n- 补齐迪达拉主动解除觉醒和巨龙爆炸的流程\n- 修正迪达拉粘土手里剑的瞄准与追踪\n- 修复角都面具、杀人蜂白装束和雷影觉醒的模型显示\n- 修复部分觉醒光环的挂点\n- 修复部分奥义眩光和离屏特效的显示问题\r\n",
     "zip":  {
-                "name":  "NarutoStormFierce-0.1.29-win64.zip",
-                "size":  75347635,
-                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.29/NarutoStormFierce-0.1.29-win64.zip"
+                "name":  "NarutoStormFierce-0.1.30-win64.zip",
+                "size":  75632043,
+                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.30/NarutoStormFierce-0.1.30-win64.zip"
             },
     "android":  {
-                    "version":  "0.1.29",
-                    "name":  "NarutoStormFierce-0.1.29-android.apk",
-                    "size":  76101487,
-                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.29/NarutoStormFierce-0.1.29-android.apk",
-                    "date":  "2026-12-05"
+                    "version":  "0.1.30",
+                    "name":  "NarutoStormFierce-0.1.30-android.apk",
+                    "size":  76446287,
+                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.30/NarutoStormFierce-0.1.30-android.apk",
+                    "date":  "2026-12-06"
                 },
-    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v0.1.29",
+    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v0.1.30",
     "update":  {
-                   "windows":  "0.1.29",
-                   "android":  "0.1.29"
+                   "windows":  "0.1.30",
+                   "android":  "0.1.30"
                },
     "mirrors":  [
                     "dl.narutofierce.top",
