@@ -1,24 +1,24 @@
 {
-    "version":  "0.1.30",
-    "tag":  "v0.1.30",
+    "version":  "0.1.31",
+    "tag":  "v0.1.31",
     "date":  "2026-12-06",
-    "notes":  "- 修复切人延迟 bug\n- 新增角都，可选 3 套服装\n- 新增迪达拉，可选 5 套服装\n- 新增新手触屏按键模式，可切换按键文字提示\n- 设置中新增「回放记录」，自动录像暂未开启\n- 联机房间移除「强制中继」选项\n\n- 精准防御现在仅反弹符合条件的飞行物\n- 提高部分瞬间觉醒的查克拉上限消耗\n- 调整连段换人的追击判定和队长交接\n- 修正援护退场动作和待命援护的命中停顿\n- 修复忍术取消后的方向跳判定\n- 修复换局期间方向跳仍可派生手里剑的问题\n\n- 补齐迪达拉主动解除觉醒和巨龙爆炸的流程\n- 修正迪达拉粘土手里剑的瞄准与追踪\n- 修复角都面具、杀人蜂白装束和雷影觉醒的模型显示\n- 修复部分觉醒光环的挂点\n- 修复部分奥义眩光和离屏特效的显示问题\r\n",
+    "notes":  "- 排位结算新增对决表，显示双方胜负、积分变化和段位\n- 触屏按键默认布局改为贴底，适配长屏和平板\n- 重绘新手触屏按键图标\n- 新手触屏模式新增表情键\n- 原有自定义触屏布局将在更新后重置一次\n\n- 修复奥义终结字幕出现时收尾动作被打断的问题\n- 奥义终结演出播完后再切入胜利演出\n- 修复投技等双方演出中，出招者仍会被其他攻击打中的问题\n- 修复空中落地和场外离地判定异常\r\n",
     "zip":  {
-                "name":  "NarutoStormFierce-0.1.30-win64.zip",
-                "size":  75632043,
-                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.30/NarutoStormFierce-0.1.30-win64.zip"
+                "name":  "NarutoStormFierce-0.1.31-win64.zip",
+                "size":  75641389,
+                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.31/NarutoStormFierce-0.1.31-win64.zip"
             },
     "android":  {
-                    "version":  "0.1.30",
-                    "name":  "NarutoStormFierce-0.1.30-android.apk",
-                    "size":  76446287,
-                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.30/NarutoStormFierce-0.1.30-android.apk",
+                    "version":  "0.1.31",
+                    "name":  "NarutoStormFierce-0.1.31-android.apk",
+                    "size":  76456823,
+                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.31/NarutoStormFierce-0.1.31-android.apk",
                     "date":  "2026-12-06"
                 },
-    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v0.1.30",
+    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v0.1.31",
     "update":  {
-                   "windows":  "0.1.30",
-                   "android":  "0.1.30"
+                   "windows":  "0.1.31",
+                   "android":  "0.1.31"
                },
     "mirrors":  [
                     "dl.narutofierce.top",
