@@ -1,24 +1,24 @@
 {
-    "version":  "0.1.28",
-    "tag":  "v0.1.28",
+    "version":  "0.1.29",
+    "tag":  "v0.1.29",
     "date":  "2026-12-05",
-    "notes":  "- 修复部分加载战斗部分忍者会报错\n- 新增泡沫，支持选择「水遁·水龙弹术」作为赛前忍术\n- 新增风，特殊技根据地面或空中状态使用不同起手动作\n- 修复部分阵容因特效资源预载异常而无法进入对战的问题\n- 补齐飞段部分服装在演出中切换模型时所需的特效资源\r\n",
+    "notes":  "- 新增千手柱间\n- 新增千手扉间\n- 新增猿飞日斩\n- 新增纲手\n- 新增我爱罗\n- 新增我爱罗（五影会谈）\n- 新增我爱罗（忍界大战）\n\n- 千手扉间加入瞬间觉醒\n- 三船加入瞬间觉醒\n- 少年卡卡西加入瞬间觉醒\n- 我爱罗（五影会谈）加入瞬间觉醒\n- 我爱罗（忍界大战）加入瞬间觉醒\n\n- 疾风传小樱和纲手新增可恢复血量白条\n- 调整香菱瞬觉回血\n- 优化白面具阿飞的虚化演出\n- 调整换人和援护规则\n- 同队选人新增角色互斥规则\n- 改善联机摇杆同步，联机双方需更新到本版\n- 修复对手提前离开导致结算卡住或误判无效的问题\n- 优化首次选人预览\n- 补齐选人和 VS 界面的附属特效\n- 修复部分投技和连段演出的摆位\n- 修复部分命中特效的朝向和附着\n- 修复九喇嘛披风火纹显示问题\r\n",
     "zip":  {
-                "name":  "NarutoStormFierce-0.1.28-win64.zip",
-                "size":  74839038,
-                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.28/NarutoStormFierce-0.1.28-win64.zip"
+                "name":  "NarutoStormFierce-0.1.29-win64.zip",
+                "size":  75347635,
+                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.29/NarutoStormFierce-0.1.29-win64.zip"
             },
     "android":  {
-                    "version":  "0.1.28",
-                    "name":  "NarutoStormFierce-0.1.28-android.apk",
-                    "size":  74875569,
-                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.28/NarutoStormFierce-0.1.28-android.apk",
+                    "version":  "0.1.29",
+                    "name":  "NarutoStormFierce-0.1.29-android.apk",
+                    "size":  76101487,
+                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.29/NarutoStormFierce-0.1.29-android.apk",
                     "date":  "2026-12-05"
                 },
-    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v0.1.28",
+    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v0.1.29",
     "update":  {
-                   "windows":  "0.1.28",
-                   "android":  "0.1.28"
+                   "windows":  "0.1.29",
+                   "android":  "0.1.29"
                },
     "mirrors":  [
                     "dl.narutofierce.top",
