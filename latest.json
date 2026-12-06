@@ -1,24 +1,24 @@
 {
-    "version":  "0.1.33",
-    "tag":  "v0.1.33",
+    "version":  "0.1.34",
+    "tag":  "v0.1.34",
     "date":  "2026-12-06",
-    "notes":  "- 修复我爱罗加载报错\n- 新增忍者蝎\n- 新增忍者千代老奶\n- 统一降低伤害调整\n\n- 实现风暴3的低空拉镖\n- 调整空连取消冲刺命中后的收招和落地判定\n- 黄芪取消前冲时可直接追击空中的对手取消前摇\n\n- 排位取消「特别上忍」段位\n- 上忍、暗部、影的门槛调整\n- 排位排行榜只显示全服前 100 名\n- 调整默认触屏布局时保留玩家自定义键位\n- 优化对战加载与特效内存占用\n- 修复安卓端部分资源读取失败的问题\n- 修复部分战斗特效的阴影显示\r\n",
+    "notes":  "修复安卓更新到 0.1.33 后提示「需要补齐游戏内容，0 个文件」的问题：新版本会自动把已下载的资源移到新位置，不消耗流量，过程中显示进度，请等它完成，不要关闭游戏\n安卓整理完资源后会删掉旧位置的资源文件，释放上一版多占的存储空间\n修复佐助须佐防御的特效位置，补上佐助三段特效\n",
     "zip":  {
-                "name":  "NarutoStormFierce-0.1.33-win64.zip",
-                "size":  76010386,
-                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.33/NarutoStormFierce-0.1.33-win64.zip"
+                "name":  "NarutoStormFierce-0.1.34-win64.zip",
+                "size":  76012791,
+                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.34/NarutoStormFierce-0.1.34-win64.zip"
             },
     "android":  {
-                    "version":  "0.1.33",
-                    "name":  "NarutoStormFierce-0.1.33-android.apk",
-                    "size":  76851229,
-                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.33/NarutoStormFierce-0.1.33-android.apk",
+                    "version":  "0.1.34",
+                    "name":  "NarutoStormFierce-0.1.34-android.apk",
+                    "size":  76865617,
+                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.34/NarutoStormFierce-0.1.34-android.apk",
                     "date":  "2026-12-06"
                 },
-    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v0.1.33",
+    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v0.1.34",
     "update":  {
-                   "windows":  "0.1.33",
-                   "android":  "0.1.33"
+                   "windows":  "0.1.34",
+                   "android":  "0.1.34"
                },
     "mirrors":  [
                     "dl.narutofierce.top",
