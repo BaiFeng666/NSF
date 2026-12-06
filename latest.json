@@ -1,24 +1,24 @@
 {
-    "version":  "0.1.35",
-    "tag":  "v0.1.35",
+    "version":  "0.1.36",
+    "tag":  "v0.1.36",
     "date":  "2026-12-07",
-    "notes":  "操作设置新增「扳机触发阈值」，可在 5%–95% 之间调整 LT/RT 的按下判定，适合扳机行程较长的外接手柄；默认保持原判定\n设置页说明卡重新排版，按钮不再超出卡片、压住底部提示栏\n修复空中防御被打后落地硬直不对的问题，按原作恢复\n修复换人后新队长偶尔被误锁、短时间无法行动的问题\n修复换人后操作输入恢复不完整的问题\n修复地面换人交接时旧队长受击状态判断错误的问题\n修复叮切（换人请求中被当身）后的无敌与顿帧时序\n修复忍术、飞行道具、援护被替身后，替身方短暂无法移动的问题\n修复换人冲刺被防住后的弹开动作\n修复受损外观和换装状态下角色表情动画不对的问题\n补全佐助（2sco）两套服装的材质\n",
+    "notes":  "修复跳标落地后摇异常\n削弱跳防，只有低空跳防落地才能无后摇\n修复鹰佐服装奥义演出\n修复排位拔线判断逃跑方错误扣分\n",
     "zip":  {
-                "name":  "NarutoStormFierce-0.1.35-win64.zip",
-                "size":  76015792,
-                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.35/NarutoStormFierce-0.1.35-win64.zip"
+                "name":  "NarutoStormFierce-0.1.36-win64.zip",
+                "size":  76016273,
+                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.36/NarutoStormFierce-0.1.36-win64.zip"
             },
     "android":  {
-                    "version":  "0.1.35",
-                    "name":  "NarutoStormFierce-0.1.35-android.apk",
-                    "size":  76867925,
-                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.35/NarutoStormFierce-0.1.35-android.apk",
+                    "version":  "0.1.36",
+                    "name":  "NarutoStormFierce-0.1.36-android.apk",
+                    "size":  76860773,
+                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.36/NarutoStormFierce-0.1.36-android.apk",
                     "date":  "2026-12-07"
                 },
-    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v0.1.35",
+    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v0.1.36",
     "update":  {
-                   "windows":  "0.1.35",
-                   "android":  "0.1.35"
+                   "windows":  "0.1.36",
+                   "android":  "0.1.36"
                },
     "mirrors":  [
                     "dl.narutofierce.top",
