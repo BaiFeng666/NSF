@@ -1,24 +1,24 @@
 {
-    "version":  "0.1.32",
-    "tag":  "v0.1.32",
+    "version":  "0.1.33",
+    "tag":  "v0.1.33",
     "date":  "2026-12-06",
-    "notes":  "- 双人普通房新增「再战」，双方同意后沿用原阵容和舞台直接开打\n- 新增广州中继服务器\n- 新增忍者团藏\n\n- 恢复瞬间觉醒原有的查克拉上限消耗\n- 瞬觉期间的碰撞与冲刺优先级按未觉醒处理\n- 瞬觉时查克拉冲刺被援护挡下会反弹\n\n- 调整迪达拉飞行时的转向和侧跳取消\n- 修复角都部分服装觉醒时的模型显示\n- 修复部分奥义结束时的动作衔接\n- 修复部分拖尾特效导致对战加载中断的问题\n- 修复部分特效的光照和阴影显示\n- 改善联机中继分配，避免测速超时导致匹配失败\r\n",
+    "notes":  "- 修复我爱罗加载报错\n- 新增忍者蝎\n- 新增忍者千代老奶\n- 统一降低伤害调整\n\n- 实现风暴3的低空拉镖\n- 调整空连取消冲刺命中后的收招和落地判定\n- 黄芪取消前冲时可直接追击空中的对手取消前摇\n\n- 排位取消「特别上忍」段位\n- 上忍、暗部、影的门槛调整\n- 排位排行榜只显示全服前 100 名\n- 调整默认触屏布局时保留玩家自定义键位\n- 优化对战加载与特效内存占用\n- 修复安卓端部分资源读取失败的问题\n- 修复部分战斗特效的阴影显示\r\n",
     "zip":  {
-                "name":  "NarutoStormFierce-0.1.32-win64.zip",
-                "size":  75786577,
-                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.32/NarutoStormFierce-0.1.32-win64.zip"
+                "name":  "NarutoStormFierce-0.1.33-win64.zip",
+                "size":  76010386,
+                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.33/NarutoStormFierce-0.1.33-win64.zip"
             },
     "android":  {
-                    "version":  "0.1.32",
-                    "name":  "NarutoStormFierce-0.1.32-android.apk",
-                    "size":  76617903,
-                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.32/NarutoStormFierce-0.1.32-android.apk",
+                    "version":  "0.1.33",
+                    "name":  "NarutoStormFierce-0.1.33-android.apk",
+                    "size":  76851229,
+                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.33/NarutoStormFierce-0.1.33-android.apk",
                     "date":  "2026-12-06"
                 },
-    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v0.1.32",
+    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v0.1.33",
     "update":  {
-                   "windows":  "0.1.32",
-                   "android":  "0.1.32"
+                   "windows":  "0.1.33",
+                   "android":  "0.1.33"
                },
     "mirrors":  [
                     "dl.narutofierce.top",
