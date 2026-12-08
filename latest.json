@@ -1,24 +1,24 @@
 {
-    "version":  "0.1.37",
-    "tag":  "v0.1.37",
-    "date":  "2026-12-07",
-    "notes":  "0.1.37更新内容:\n\n新增忍者大蛇丸\n新增忍者君麻吕\n新增忍者次郎坊\n新增忍者鬼童丸\n新增忍者鸣人（六道仙人模式）  \n\n九喇嘛连结鸣人特殊技新增攻击判定\n调整阿斯玛和疾风传宁次的瞬觉消耗\n觉醒机制调整，瞬觉须查克拉上限高于 50% 才能开启\n修正地面换人的交接判定\n调整即时替身的按键判定窗口\n调整白面具虚化成功的判定时机\n修复部分傀儡动作和角色碎衣显示  \n\n排位三局两胜门槛降至上忍（1400 分）\n修复闪退重进后因旧房间占位而无法匹配的问题\n排位界面支持触屏切换出战阵容\n优化排位战绩和结算界面\n联机载入页显示双方昵称和各自的载入进度  \n\n新增贴图精度设置，降低安卓端内存占用\n优化战斗模型、特效和阴影渲染\n减少演出开始时的卡顿",
+    "version":  "0.1.38",
+    "tag":  "v0.1.38",
+    "date":  "2026-12-08",
+    "notes":  "新增忍者佐助（轮回写轮眼）\n新增忍者左近／右近\n新增忍者小南\n新增忍者带土（失控）\n新增忍者戴面具的男人\n新增忍者多由也\n消耗查克拉上限的瞬间觉醒，上限超过一半才能开启\n九喇嘛连结鸣人穿越斩判定变窄，生效前侧移可躲\n修复打回原地时援护代替和救援的问题\n修复深渊救援落点\n修复奥义收尾和受击落点\n修复鬼童丸穿墙\n修复受击时补按替身的时机\n修复残留镜头震动\n修复水面材质显示问题\n开始排位匹配前自动检查版本\n优化排位主页和结算页显示\n新增夸克网盘下载完整资源包，可在游戏内导入更新\nPC 版和安卓版性能优化\n",
     "zip":  {
-                "name":  "NarutoStormFierce-0.1.37-win64.zip",
-                "size":  76630098,
-                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.37/NarutoStormFierce-0.1.37-win64.zip"
+                "name":  "NarutoStormFierce-0.1.38-win64.zip",
+                "size":  79271626,
+                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.38/NarutoStormFierce-0.1.38-win64.zip"
             },
     "android":  {
-                    "version":  "0.1.37",
-                    "name":  "NarutoStormFierce-0.1.37-android.apk",
-                    "size":  77531809,
-                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.37/NarutoStormFierce-0.1.37-android.apk",
-                    "date":  "2026-12-07"
+                    "version":  "0.1.38",
+                    "name":  "NarutoStormFierce-0.1.38-android.apk",
+                    "size":  77962727,
+                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.38/NarutoStormFierce-0.1.38-android.apk",
+                    "date":  "2026-12-08"
                 },
-    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v0.1.37",
+    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v0.1.38",
     "update":  {
-                   "windows":  "0.1.37",
-                   "android":  "0.1.37"
+                   "windows":  "0.1.38",
+                   "android":  "0.1.38"
                },
     "mirrors":  [
                     "dl.narutofierce.top",
@@ -27,5 +27,6 @@
                     "fastgit.cc",
                     "cdn.akaere.online",
                     "ghfast.top"
-                ]
+                ],
+    "quark":  "https://pan.quark.cn/s/e5cd2a0a9d48"
 }
