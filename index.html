@@ -168,6 +168,10 @@
   .dl-actions{display:flex;gap:16px;flex-wrap:wrap;margin-top:24px}
   .dl-main h3{margin:0 0 18px;font-size:1.35rem;font-weight:900}
   .download-links{display:flex;justify-content:center;margin-top:30px}
+  .quark{margin-bottom:26px}
+  .quark p{margin:0;font-weight:700;line-height:1.7}
+  .quark .dl-actions{margin-top:20px}
+  .dl-sub{margin:30px 0 16px;font-size:1.05rem;font-weight:900;color:var(--dim)}
   @media(max-width:880px){.dl{grid-template-columns:1fr}}
   .dl-main{overflow:hidden;background:var(--white)}
   .dl-main::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
@@ -264,7 +268,7 @@
     <div class="en">NARUTO STORM FIERCE</div>
     <p class="lead">独立开发的粉丝向游戏，专注<strong>纯粹的格斗对战</strong>。<br>Windows 和 Android 均从项目源码构建，原生运行，无需模拟器。</p>
     <div class="hero-cta">
-      <a class="btn btn-primary" href="#download">
+      <a class="btn btn-primary" href="https://pan.quark.cn/s/e5cd2a0a9d48" rel="noopener" data-quark>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>
         免费下载
       </a>
@@ -429,8 +433,16 @@
       <div class="sec-head reveal">
         <span class="eyebrow">Download</span>
         <h2>立即开战</h2>
-        <p>选择你的平台，下载最新版本。</p>
+        <p>推荐用夸克网盘下载，速度快、一次下全。</p>
       </div>
+      <div class="card dl-main quark reveal">
+        <h3>夸克网盘（推荐）</h3>
+        <p>网盘里有 PC 版 ZIP、安卓 APK 和完整资源包（<code>.nsfpack</code>，PC 与安卓通用），按平台下载程序，再下载资源包。</p>
+        <div class="dl-actions">
+          <a class="btn btn-primary" href="https://pan.quark.cn/s/e5cd2a0a9d48" rel="noopener" data-quark>夸克网盘下载</a>
+        </div>
+      </div>
+      <div class="dl-sub reveal">备用：GitHub 下载</div>
       <div class="dl">
         <div class="card dl-main reveal">
           <h3>Windows PC</h3>
@@ -441,7 +453,7 @@
             <div><small>发布日期</small><strong id="ver-date">—</strong></div>
           </div>
           <div class="dl-actions">
-            <a id="dl-full" class="btn btn-primary" aria-disabled="true" href="#">下载 Windows ZIP</a>
+            <a id="dl-full" class="btn btn-ghost" aria-disabled="true" href="#">下载 Windows ZIP</a>
           </div>
           <details class="mirrors" id="mirrors" hidden>
             <summary><span>下载慢？使用 PC 加速镜像</span><span class="chev">▾</span></summary>
@@ -460,7 +472,7 @@
             <div><small>发布日期</small><strong id="android-date">—</strong></div>
           </div>
           <div class="dl-actions">
-            <a id="dl-apk" class="btn btn-primary" aria-disabled="true" href="#">下载安卓 APK</a>
+            <a id="dl-apk" class="btn btn-ghost" aria-disabled="true" href="#">下载安卓 APK</a>
           </div>
           <details class="mirrors" id="android-mirrors" hidden>
             <summary><span>下载慢？使用安卓加速镜像</span><span class="chev">▾</span></summary>
@@ -478,7 +490,7 @@
           <h3>PC 安装与更新</h3>
           <ol>
             <li>下载 ZIP 后<b>完整解压</b>到普通文件夹。</li>
-            <li>双击 <code>NarutoStormFierce.exe</code> 启动游戏。首次打开会在游戏内下载约 <b>1.8 GB</b> 内容，下完直接进入主菜单。</li>
+            <li>双击 <code>NarutoStormFierce.exe</code> 启动游戏。首次打开需要约 <b>1.8 GB</b> 内容：可在游戏内直接下载；也可点「<b>手动下载</b>」→「<b>导入资源包</b>」，选中从夸克下好的 <code>.nsfpack</code>。</li>
             <li>有新版本时游戏内会提示，点「<b>立即更新</b>」只下载变化部分，校验后自动重启。</li>
           </ol>
           <div class="sys">
@@ -491,7 +503,7 @@
           <h3>安卓安装与更新</h3>
           <ol>
             <li>下载 APK，按系统提示允许浏览器安装应用。</li>
-            <li>安装后横屏启动。首次打开会在游戏内下载约 <b>1.8 GB</b> 内容，建议连接 Wi-Fi。</li>
+            <li>安装后横屏启动。首次打开需要约 <b>1.8 GB</b> 内容：可在游戏内直接下载（建议 Wi-Fi）；也可点「<b>手动下载</b>」→「<b>导入资源包</b>」，选中从夸克下好的 <code>.nsfpack</code>。</li>
             <li>有新版本时游戏内会提示，点「<b>立即更新</b>」下载后按系统提示允许安装，装好从桌面重新打开。</li>
           </ol>
           <div class="sys">
@@ -594,6 +606,8 @@
     if (android && android.size) sizes.push("安卓 " + mb(android.size));
     if (sizes.length) $("hero-size").textContent = sizes.join(" / ");
     if (info.notes) { var n = $("notes"); n.hidden = false; n.textContent = info.notes; }
+    if (info.quark && /^https:\/\/pan\.quark\.cn\//.test(info.quark))
+      document.querySelectorAll("[data-quark]").forEach(function (q) { q.href = info.quark; });
   }
 
   function renderHistory(list) {
