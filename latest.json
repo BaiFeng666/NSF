@@ -1,24 +1,24 @@
 {
-    "version":  "0.1.40",
-    "tag":  "v0.1.40",
-    "date":  "2026-12-09",
-    "notes":  "0.1.40更新内容:\n\n新增忍者自来也\n新增忍者宇智波止水\n新增忍者漩涡玖辛奈\n新增忍者野原琳\n新增忍者千手柱间（秽土转生）\n新增忍者波风水门（秽土转生）\n新增忍者勘九郎\n新增忍者第四代风影\n新增忍者第三代雷影\n新增忍者第二代土影\n新增忍者第二代水影\n新增忍者半藏  \n\n死水特殊技升级\n二代水影支持瞬间觉醒\n自来也支持瞬间觉醒\n\n新增 9 张舞台，排位随机舞台增至 29 张\n\n对局结束后可选择保存录像\n以后出奇怪的bug可以直接保存录像发给我\n录像列表支持导出和删除\n回放与观战新增触屏退出按钮  \n\n修正奥义援护代挡条件，两个援护槽须全满\n修复部分演出最后一击的受击判定\n修复部分动作结束后镜头焦点残留\n恢复受击落地震屏和技能音效的距离衰减\n优化选人界面的角色预览加载",
+    "version":  "0.1.41",
+    "tag":  "v0.1.41",
+    "date":  "2026-12-10",
+    "notes":  "0.1.41更新内容:\n\n新增忍者日向花火  \n新增忍者机械鸣人  \n新增忍者夕日红  \n新增忍者宇智波带土（面具破碎）  \n新增忍者宇智波斑（秽土转生・解）  \n新增忍者漩涡鸣人（老年）  \n新增忍者宇智波佐助（老年）  \n\n新增单人奥义终结图  \n破面带土新增神威虚实变招  \n解斑普攻第三段可反弹飞行道具  \n修正大多忍术的查克拉消耗  （消耗更多）\n\n新增雷电砂漠、静动之森（傍晚）和朝霞下的原野  \n排位随机舞台增至 32 张  \n\n虚拟手柄新增半屏右摇杆选项  \n修复扉间奥义中脸部缺失  \n修复二代土影奥义落空后分身残留  \n修复部分选人和 VS 模型的透明效果  \n降低战斗资源内存占用，优化安卓特效预加载与回收",
     "zip":  {
-                "name":  "NarutoStormFierce-0.1.40-win64.zip",
-                "size":  78277022,
-                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.40/NarutoStormFierce-0.1.40-win64.zip"
+                "name":  "NarutoStormFierce-0.1.41-win64.zip",
+                "size":  79217777,
+                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.41/NarutoStormFierce-0.1.41-win64.zip"
             },
     "android":  {
-                    "version":  "0.1.40",
-                    "name":  "NarutoStormFierce-0.1.40-android.apk",
-                    "size":  79235037,
-                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.40/NarutoStormFierce-0.1.40-android.apk",
-                    "date":  "2026-12-09"
+                    "version":  "0.1.41",
+                    "name":  "NarutoStormFierce-0.1.41-android.apk",
+                    "size":  80326909,
+                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.41/NarutoStormFierce-0.1.41-android.apk",
+                    "date":  "2026-12-10"
                 },
-    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v0.1.40",
+    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v0.1.41",
     "update":  {
-                   "windows":  "0.1.40",
-                   "android":  "0.1.40"
+                   "windows":  "0.1.41",
+                   "android":  "0.1.41"
                },
     "mirrors":  [
                     "dl.narutofierce.top",
