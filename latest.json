@@ -1,24 +1,24 @@
 {
-    "version":  "0.1.42",
-    "tag":  "v0.1.42",
+    "version":  "0.1.43",
+    "tag":  "v0.1.43",
     "date":  "2026-12-11",
-    "notes":  "0.1.42更新内容:\n\n新增忍者宇智波斑（六道）\n\n新增舞台五影会谈场、尾兽遗迹和蛇潜窟\n排位随机舞台增至 35 张\n\n换人时，各队员保留自己的查克拉上限和恢复等待时间\n修复奥义起手切人后战斗卡住的问题\n修复解斑在联机和排位中无法出战的问题\n修复三局两胜中途断线时误结算整场胜负的问题\n\n降低战斗中的内存占用\n优化选人和对战的资源加载\n改善退回主菜单后的资源回收\n",
+    "notes":  "0.1.43更新内容:\n\n修复 Windows 和安卓端预加载战斗特效时报错的问题\n修复六道斑求道玉的预备表现和瞬移后的清除时机\n修复六道斑瞬移普攻的命中姿势\n恢复六道斑轮墓分身的常驻折射效果\n修正战斗特效的预加载范围\n降低战斗资源的内存占用\n",
     "zip":  {
-                "name":  "NarutoStormFierce-0.1.42-win64.zip",
-                "size":  79535849,
-                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.42/NarutoStormFierce-0.1.42-win64.zip"
+                "name":  "NarutoStormFierce-0.1.43-win64.zip",
+                "size":  79531030,
+                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.43/NarutoStormFierce-0.1.43-win64.zip"
             },
     "android":  {
-                    "version":  "0.1.42",
-                    "name":  "NarutoStormFierce-0.1.42-android.apk",
-                    "size":  80749623,
-                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.42/NarutoStormFierce-0.1.42-android.apk",
+                    "version":  "0.1.43",
+                    "name":  "NarutoStormFierce-0.1.43-android.apk",
+                    "size":  80749335,
+                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.43/NarutoStormFierce-0.1.43-android.apk",
                     "date":  "2026-12-11"
                 },
-    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v0.1.42",
+    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v0.1.43",
     "update":  {
-                   "windows":  "0.1.42",
-                   "android":  "0.1.42"
+                   "windows":  "0.1.43",
+                   "android":  "0.1.43"
                },
     "mirrors":  [
                     "dl.narutofierce.top",
