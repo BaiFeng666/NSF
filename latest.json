@@ -1,24 +1,24 @@
 {
-    "version":  "0.1.46",
-    "tag":  "v0.1.46",
+    "version":  "0.1.47",
+    "tag":  "v0.1.47",
     "date":  "2026-12-12",
-    "notes":  "0.1.46更新内容:\n\n修复部分对局加载时读取特效索引报错的问题\n",
+    "notes":  "0.1.47更新内容:\n\n修复三局两胜时因援护受击导致对局卡在回合之间的问题\n修复联机大厅的准备等按钮有时点不动的问题\n完善带土神威虚实变招的旋涡、落地气浪和吸入镜头\n完善终章佐助黑色千鸟的特效\n修正轮墓分身的求道玉表现\n优化部分角色动作的伴随特效\n降低战斗特效目录的内存占用\n关闭角色阴影后释放对应的渲染资源\n",
     "zip":  {
-                "name":  "NarutoStormFierce-0.1.46-win64.zip",
-                "size":  79542363,
-                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.46/NarutoStormFierce-0.1.46-win64.zip"
+                "name":  "NarutoStormFierce-0.1.47-win64.zip",
+                "size":  79592801,
+                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.47/NarutoStormFierce-0.1.47-win64.zip"
             },
     "android":  {
-                    "version":  "0.1.46",
-                    "name":  "NarutoStormFierce-0.1.46-android.apk",
-                    "size":  80760835,
-                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.46/NarutoStormFierce-0.1.46-android.apk",
+                    "version":  "0.1.47",
+                    "name":  "NarutoStormFierce-0.1.47-android.apk",
+                    "size":  80822791,
+                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.47/NarutoStormFierce-0.1.47-android.apk",
                     "date":  "2026-12-12"
                 },
-    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v0.1.46",
+    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v0.1.47",
     "update":  {
-                   "windows":  "0.1.46",
-                   "android":  "0.1.46"
+                   "windows":  "0.1.47",
+                   "android":  "0.1.47"
                },
     "mirrors":  [
                     "dl.narutofierce.top",
