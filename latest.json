@@ -1,24 +1,24 @@
 {
-    "version":  "0.1.43",
-    "tag":  "v0.1.43",
-    "date":  "2026-12-11",
-    "notes":  "0.1.43更新内容:\n\n修复 Windows 和安卓端预加载战斗特效时报错的问题\n修复六道斑求道玉的预备表现和瞬移后的清除时机\n修复六道斑瞬移普攻的命中姿势\n恢复六道斑轮墓分身的常驻折射效果\n修正战斗特效的预加载范围\n降低战斗资源的内存占用\n",
+    "version":  "0.1.44",
+    "tag":  "v0.1.44",
+    "date":  "2026-12-12",
+    "notes":  "0.1.44更新内容:\n\n修复安卓端读取战斗特效数据时可能报错的问题\n优化 Windows 对局加载时的内存回收，减轻卡顿\n降低资源包索引和解压时的内存占用\n减少战斗特效预加载时的内存占用\n",
     "zip":  {
-                "name":  "NarutoStormFierce-0.1.43-win64.zip",
-                "size":  79531030,
-                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.43/NarutoStormFierce-0.1.43-win64.zip"
+                "name":  "NarutoStormFierce-0.1.44-win64.zip",
+                "size":  79534420,
+                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.44/NarutoStormFierce-0.1.44-win64.zip"
             },
     "android":  {
-                    "version":  "0.1.43",
-                    "name":  "NarutoStormFierce-0.1.43-android.apk",
-                    "size":  80749335,
-                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.43/NarutoStormFierce-0.1.43-android.apk",
-                    "date":  "2026-12-11"
+                    "version":  "0.1.44",
+                    "name":  "NarutoStormFierce-0.1.44-android.apk",
+                    "size":  80753819,
+                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.44/NarutoStormFierce-0.1.44-android.apk",
+                    "date":  "2026-12-12"
                 },
-    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v0.1.43",
+    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v0.1.44",
     "update":  {
-                   "windows":  "0.1.43",
-                   "android":  "0.1.43"
+                   "windows":  "0.1.44",
+                   "android":  "0.1.44"
                },
     "mirrors":  [
                     "dl.narutofierce.top",
