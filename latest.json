@@ -1,24 +1,24 @@
 {
-    "version":  "0.1.44",
-    "tag":  "v0.1.44",
+    "version":  "0.1.45",
+    "tag":  "v0.1.45",
     "date":  "2026-12-12",
-    "notes":  "0.1.44更新内容:\n\n修复安卓端读取战斗特效数据时可能报错的问题\n优化 Windows 对局加载时的内存回收，减轻卡顿\n降低资源包索引和解压时的内存占用\n减少战斗特效预加载时的内存占用\n",
+    "notes":  "0.1.45更新内容:\n\n修复 Windows 端进入对局时卡在音频加载的问题\n改进手动导入资源包时的错误提示\n降低战斗特效和角色动画的内存占用\n",
     "zip":  {
-                "name":  "NarutoStormFierce-0.1.44-win64.zip",
-                "size":  79534420,
-                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.44/NarutoStormFierce-0.1.44-win64.zip"
+                "name":  "NarutoStormFierce-0.1.45-win64.zip",
+                "size":  79539566,
+                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.45/NarutoStormFierce-0.1.45-win64.zip"
             },
     "android":  {
-                    "version":  "0.1.44",
-                    "name":  "NarutoStormFierce-0.1.44-android.apk",
-                    "size":  80753819,
-                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.44/NarutoStormFierce-0.1.44-android.apk",
+                    "version":  "0.1.45",
+                    "name":  "NarutoStormFierce-0.1.45-android.apk",
+                    "size":  80759595,
+                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.45/NarutoStormFierce-0.1.45-android.apk",
                     "date":  "2026-12-12"
                 },
-    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v0.1.44",
+    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v0.1.45",
     "update":  {
-                   "windows":  "0.1.44",
-                   "android":  "0.1.44"
+                   "windows":  "0.1.45",
+                   "android":  "0.1.45"
                },
     "mirrors":  [
                     "dl.narutofierce.top",
