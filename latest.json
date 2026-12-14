@@ -1,32 +1,32 @@
 {
-  "version": "0.1.49",
-  "tag": "v0.1.49",
-  "date": "2026-12-14",
-  "notes": "0.1.49更新内容:\n\n新增漩涡博人\n新增药师兜（仙人模式）\n新增通用联手奥义，双人和三人队伍满足条件时可用 YYYB 发动\n黄芪命中后可手动呼叫援护，最多接两轮追击  \n\n夕日红、羽衣、因陀罗和阿修罗新增特殊技（ 来自evo）\n补齐瞬间觉醒开启和结束时的音效\n修复部分奥义台词漏播、附属模型朝向及特效显示问题  \n\n排位中止时，若能确认只有一方断开服务器，该方按逃跑判负\n无法判定责任的中止局不扣分，24 小时内累计 3 次异常中止会触发 10 分钟排位冷却\n修复击倒对手后换人可能导致排位胜负判反的问题  \n\n优化粒子和场景特效渲染\n修复 Windows 缓存盘空间不足时战斗界面和音频加载失败的问题\n",
-  "zip": {
-    "name": "NarutoStormFierce-0.1.49-win64.zip",
-    "size": 80009242,
-    "url": "https://github.com/BaiFeng666/NSF/releases/download/v0.1.49/NarutoStormFierce-0.1.49-win64.zip"
-  },
-  "android": {
-    "version": "0.1.49",
-    "name": "NarutoStormFierce-0.1.49-android.apk",
-    "size": 81376205,
-    "url": "https://github.com/BaiFeng666/NSF/releases/download/v0.1.49/NarutoStormFierce-0.1.49-android.apk",
-    "date": "2026-12-14"
-  },
-  "release_url": "https://github.com/BaiFeng666/NSF/releases/tag/v0.1.49",
-  "update": {
-    "windows": "0.1.49",
-    "android": "0.1.49"
-  },
-  "mirrors": [
-    "dl.narutofierce.top",
-    "gh-proxy.com",
-    "gh.monlor.com",
-    "fastgit.cc",
-    "cdn.akaere.online",
-    "ghfast.top"
-  ],
-  "quark": "https://pan.quark.cn/s/e5cd2a0a9d48"
+    "version":  "0.1.50",
+    "tag":  "v0.1.50",
+    "date":  "2026-12-14",
+    "notes":  "0.1.50更新内容:\n\n新增宇智波樱（BORUTO）\n新增漩涡雏田（BORUTO）\n新增奈良鹿丸（BORUTO）\n新增秋道丁次（BORUTO）\n新增山中佐井（BORUTO）\n新增洛克李（BORUTO）\n新增天天（BORUTO）\n新增犬冢牙（BORUTO），搭档为朱丸\n新增油女志乃（BORUTO）\n新增我爱罗（BORUTO）\n新增勘九郎（BORUTO）\n新增奈良手鞠（BORUTO）\n新增懒（雷影・艾）\n\n新增武士桥（下）、木叶之森（傍晚）、静动之森（夜晚）和忍界武斗祭比赛会场\n排位随机舞台扩充至 42 张\n忍界武斗祭比赛会场的大屏幕可实时显示场内画面\n\n练习赛可在暂停菜单开启招式名称显示\n安卓端支持自定义战斗和菜单的键盘按键\n战斗中使用键盘会隐藏虚拟手柄，触屏可重新唤出\n触屏组合键支持胶囊、圆形、方形和菱形\n\n修复对手在分出胜负时断线，房间对战可能一直卡在等待的问题\n修复排位匹配队列登记异常，恢复后台人数和等待时长统计\n优化角色、舞台、特效和音频的并行加载，缩短 VS 等待\n安卓画质选项会根据设备支持情况显示，改善部分设备的贴图兼容性\n修复部分舞台岩石纯黑、选人和 VS 预览缺少战损模型，以及夜凯演出的画面异常\n",
+    "zip":  {
+                "name":  "NarutoStormFierce-0.1.50-win64.zip",
+                "size":  81063661,
+                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.50/NarutoStormFierce-0.1.50-win64.zip"
+            },
+    "android":  {
+                    "version":  "0.1.50",
+                    "name":  "NarutoStormFierce-0.1.50-android.apk",
+                    "size":  82375447,
+                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.50/NarutoStormFierce-0.1.50-android.apk",
+                    "date":  "2026-12-14"
+                },
+    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v0.1.50",
+    "update":  {
+                   "windows":  "0.1.50",
+                   "android":  "0.1.50"
+               },
+    "mirrors":  [
+                    "dl.narutofierce.top",
+                    "gh-proxy.com",
+                    "gh.monlor.com",
+                    "fastgit.cc",
+                    "cdn.akaere.online",
+                    "ghfast.top"
+                ],
+    "quark":  "https://pan.quark.cn/s/e5cd2a0a9d48"
 }
