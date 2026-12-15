@@ -1,24 +1,24 @@
 {
-    "version":  "0.1.50",
-    "tag":  "v0.1.50",
-    "date":  "2026-12-14",
-    "notes":  "0.1.50更新内容:\n\n新增宇智波樱（BORUTO）\n新增漩涡雏田（BORUTO）\n新增奈良鹿丸（BORUTO）\n新增秋道丁次（BORUTO）\n新增山中佐井（BORUTO）\n新增洛克李（BORUTO）\n新增天天（BORUTO）\n新增犬冢牙（BORUTO），搭档为朱丸\n新增油女志乃（BORUTO）\n新增我爱罗（BORUTO）\n新增勘九郎（BORUTO）\n新增奈良手鞠（BORUTO）\n新增懒（雷影・艾）\n\n新增武士桥（下）、木叶之森（傍晚）、静动之森（夜晚）和忍界武斗祭比赛会场\n排位随机舞台扩充至 42 张\n忍界武斗祭比赛会场的大屏幕可实时显示场内画面\n\n练习赛可在暂停菜单开启招式名称显示\n安卓端支持自定义战斗和菜单的键盘按键\n战斗中使用键盘会隐藏虚拟手柄，触屏可重新唤出\n触屏组合键支持胶囊、圆形、方形和菱形\n\n修复对手在分出胜负时断线，房间对战可能一直卡在等待的问题\n修复排位匹配队列登记异常，恢复后台人数和等待时长统计\n优化角色、舞台、特效和音频的并行加载，缩短 VS 等待\n安卓画质选项会根据设备支持情况显示，改善部分设备的贴图兼容性\n修复部分舞台岩石纯黑、选人和 VS 预览缺少战损模型，以及夜凯演出的画面异常\n",
+    "version":  "0.1.51",
+    "tag":  "v0.1.51",
+    "date":  "2026-12-15",
+    "notes":  "0.1.51更新内容:\n\n新增忍者漩涡博人（中忍考试）  \n新增忍者宇智波佐良娜  \n新增忍者漩涡鸣人（七代目火影）  \n新增忍者宇智波佐助（博人传）\n\n白面具新增忍术「宇智波反弹」  \n反弹持续期间可以进行神威位移\n反弹成功后可选择不动吹飞、绕背击飞或无消耗发动神威位移\n\n修复雏田的投技姿态  \n修正分身出入场烟雾的触发时机  \n修正独立同伴在奥义演出中的暂停与恢复  \n修复部分特效的材质和渲染异常",
     "zip":  {
-                "name":  "NarutoStormFierce-0.1.50-win64.zip",
-                "size":  81063661,
-                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.50/NarutoStormFierce-0.1.50-win64.zip"
+                "name":  "NarutoStormFierce-0.1.51-win64.zip",
+                "size":  81429859,
+                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.51/NarutoStormFierce-0.1.51-win64.zip"
             },
     "android":  {
-                    "version":  "0.1.50",
-                    "name":  "NarutoStormFierce-0.1.50-android.apk",
-                    "size":  82375447,
-                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.50/NarutoStormFierce-0.1.50-android.apk",
-                    "date":  "2026-12-14"
+                    "version":  "0.1.51",
+                    "name":  "NarutoStormFierce-0.1.51-android.apk",
+                    "size":  82705777,
+                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.51/NarutoStormFierce-0.1.51-android.apk",
+                    "date":  "2026-12-15"
                 },
-    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v0.1.50",
+    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v0.1.51",
     "update":  {
-                   "windows":  "0.1.50",
-                   "android":  "0.1.50"
+                   "windows":  "0.1.51",
+                   "android":  "0.1.51"
                },
     "mirrors":  [
                     "dl.narutofierce.top",
