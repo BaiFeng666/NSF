@@ -1,24 +1,24 @@
 {
-    "version":  "0.1.51",
-    "tag":  "v0.1.51",
+    "version":  "0.1.52",
+    "tag":  "v0.1.52",
     "date":  "2026-12-15",
-    "notes":  "0.1.51更新内容:\n\n新增忍者漩涡博人（中忍考试）  \n新增忍者宇智波佐良娜  \n新增忍者漩涡鸣人（七代目火影）  \n新增忍者宇智波佐助（博人传）\n\n白面具新增忍术「宇智波反弹」  \n反弹持续期间可以进行神威位移\n反弹成功后可选择不动吹飞、绕背击飞或无消耗发动神威位移\n\n修复雏田的投技姿态  \n修正分身出入场烟雾的触发时机  \n修正独立同伴在奥义演出中的暂停与恢复  \n修复部分特效的材质和渲染异常",
+    "notes":  "0.1.52更新内容:\n\n新增忍者漩涡博人（科学忍具）\n新增忍者漩涡博人（楔）\n新增忍者宇智波佐助（支撑之影）\n新增忍者博罗\n\n白面具的「宇智波反弹」可弹回飞行物并触发选招\n调整「宇智波反弹」原地吹飞伤害\n修正黄芪两轮援护追击的判定，觉醒中的队员无法参与\n修复部分觉醒蓄力忍术的技能槽对应错误\n排位结算页面调整\n修复单屏奥义误显示分隔板的问题\n修复部分受击特效、角色特效和烟尘的显示问题",
     "zip":  {
-                "name":  "NarutoStormFierce-0.1.51-win64.zip",
-                "size":  81429859,
-                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.51/NarutoStormFierce-0.1.51-win64.zip"
+                "name":  "NarutoStormFierce-0.1.52-win64.zip",
+                "size":  81646031,
+                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.52/NarutoStormFierce-0.1.52-win64.zip"
             },
     "android":  {
-                    "version":  "0.1.51",
-                    "name":  "NarutoStormFierce-0.1.51-android.apk",
-                    "size":  82705777,
-                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.51/NarutoStormFierce-0.1.51-android.apk",
+                    "version":  "0.1.52",
+                    "name":  "NarutoStormFierce-0.1.52-android.apk",
+                    "size":  82928975,
+                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.52/NarutoStormFierce-0.1.52-android.apk",
                     "date":  "2026-12-15"
                 },
-    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v0.1.51",
+    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v0.1.52",
     "update":  {
-                   "windows":  "0.1.51",
-                   "android":  "0.1.51"
+                   "windows":  "0.1.52",
+                   "android":  "0.1.52"
                },
     "mirrors":  [
                     "dl.narutofierce.top",
