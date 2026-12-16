@@ -1,24 +1,24 @@
 {
-    "version":  "0.1.52",
-    "tag":  "v0.1.52",
-    "date":  "2026-12-15",
-    "notes":  "0.1.52更新内容:\n\n新增忍者漩涡博人（科学忍具）\n新增忍者漩涡博人（楔）\n新增忍者宇智波佐助（支撑之影）\n新增忍者博罗\n\n白面具的「宇智波反弹」可弹回飞行物并触发选招\n调整「宇智波反弹」原地吹飞伤害\n修正黄芪两轮援护追击的判定，觉醒中的队员无法参与\n修复部分觉醒蓄力忍术的技能槽对应错误\n排位结算页面调整\n修复单屏奥义误显示分隔板的问题\n修复部分受击特效、角色特效和烟尘的显示问题",
+    "version":  "0.1.53",
+    "tag":  "v0.1.53",
+    "date":  "2026-12-16",
+    "notes":  "0.1.53更新内容:\n卡忍术机制升级\n新增忍者宇智波佐良娜（千鸟）  \n新增忍者巳月  \n新增忍者川木  \n新增忍者漩涡鸣人（重粒子模式）  \n新增忍者大筒木桃式  \n新增忍者大筒木金式  \n新增忍者慈弦  \n新增忍者果心居士  \n新增忍者迪鲁达\n\n面具男、巳月、重粒子鸣人和带土新增瞬间觉醒  \n疾风传牙、阿飞和蛇斗篷兜新增瞬间觉醒  \n自来也瞬间觉醒消耗调整为每秒 6 点  \n加快「宇智波反弹」前摇，可拦截远程奥义起手弹体  \n修正精防、回天和宇智波反弹对贯穿弹体的判定  \n修正踉跄方向和浮空击退的衔接\n \n恢复部分奥义演出的四分屏  \n修复部分烟尘遮挡和演出镜头显示问题",
     "zip":  {
-                "name":  "NarutoStormFierce-0.1.52-win64.zip",
-                "size":  81646031,
-                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.52/NarutoStormFierce-0.1.52-win64.zip"
+                "name":  "NarutoStormFierce-0.1.53-win64.zip",
+                "size":  82164221,
+                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.53/NarutoStormFierce-0.1.53-win64.zip"
             },
     "android":  {
-                    "version":  "0.1.52",
-                    "name":  "NarutoStormFierce-0.1.52-android.apk",
-                    "size":  82928975,
-                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.52/NarutoStormFierce-0.1.52-android.apk",
-                    "date":  "2026-12-15"
+                    "version":  "0.1.53",
+                    "name":  "NarutoStormFierce-0.1.53-android.apk",
+                    "size":  83497675,
+                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v0.1.53/NarutoStormFierce-0.1.53-android.apk",
+                    "date":  "2026-12-16"
                 },
-    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v0.1.52",
+    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v0.1.53",
     "update":  {
-                   "windows":  "0.1.52",
-                   "android":  "0.1.52"
+                   "windows":  "0.1.53",
+                   "android":  "0.1.53"
                },
     "mirrors":  [
                     "dl.narutofierce.top",
