@@ -1,32 +1,32 @@
 {
-  "version": "1.0.4",
-  "tag": "v1.0.4",
-  "date": "2026-12-18",
-  "notes": "1.0.4更新内容:\n\n针对喜欢打人机的玩家进行的一次升级\n人机ai能力提升，现在分为简单、普通、困难三档\n新增爬塔模式，层数不限，越往上电脑越强 \n新增爬塔排行榜，同层按通关用时排名  \n每日爬塔最多可领 600 激战币，在每日任务领取  \n\n注册时可填写邀请码，双方各得 1000 激战币  \n\n本地人机新增简单、普通、困难三档  \n电脑会根据战况使用援护、换人接连段和反击  \n主页可编辑默认阵容，排位、房间和爬塔共用  \n训练场和本地对战移入对战模式选择  \n\n可从排行榜、战绩、公屏和房间查看玩家资料  \n优化排位阵容预览、菜单布局和按钮显示\r\n",
-  "zip": {
-    "name": "NarutoStormFierce-1.0.4-win64.zip",
-    "size": 152495184,
-    "url": "https://github.com/BaiFeng666/NSF/releases/download/v1.0.4/NarutoStormFierce-1.0.4-win64.zip"
-  },
-  "android": {
-    "version": "1.0.4",
-    "name": "NarutoStormFierce-1.0.4-android.apk",
-    "size": 154446668,
-    "url": "https://github.com/BaiFeng666/NSF/releases/download/v1.0.4/NarutoStormFierce-1.0.4-android.apk",
-    "date": "2026-12-18"
-  },
-  "release_url": "https://github.com/BaiFeng666/NSF/releases/tag/v1.0.4",
-  "update": {
-    "windows": "1.0.4",
-    "android": "1.0.4"
-  },
-  "mirrors": [
-    "dl.narutofierce.top",
-    "gh-proxy.com",
-    "gh.monlor.com",
-    "fastgit.cc",
-    "cdn.akaere.online",
-    "ghfast.top"
-  ],
-  "quark": "https://pan.quark.cn/s/e5cd2a0a9d48"
+    "version":  "1.0.5",
+    "tag":  "v1.0.5",
+    "date":  "2026-12-19",
+    "notes":  "1.0.5更新内容:\n\n训练场开放全忍者\n房间对战共享双方已拥有的忍者\n房间对战统一星级，取消星级伤害差\n\n新增排位匹配成功演出\n阵容编辑支持鼠标和触屏拖动换位\n修复紧凑选人界面的文字重叠\n修复联机载入时双方进度显示重叠\n优化对战结束后的返回过场  \n\n调整主页公告位置\n修复大厅聊天未读红点异常\n修复更新下载卡住后反复重试原线路的问题，连续 20 秒无进展会自动尝试备用线路\r\n",
+    "zip":  {
+                "name":  "NarutoStormFierce-1.0.5-win64.zip",
+                "size":  152519740,
+                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.5/NarutoStormFierce-1.0.5-win64.zip"
+            },
+    "android":  {
+                    "version":  "1.0.5",
+                    "name":  "NarutoStormFierce-1.0.5-android.apk",
+                    "size":  154466008,
+                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.5/NarutoStormFierce-1.0.5-android.apk",
+                    "date":  "2026-12-19"
+                },
+    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v1.0.5",
+    "update":  {
+                   "windows":  "1.0.5",
+                   "android":  "1.0.5"
+               },
+    "mirrors":  [
+                    "dl.narutofierce.top",
+                    "gh-proxy.com",
+                    "gh.monlor.com",
+                    "fastgit.cc",
+                    "cdn.akaere.online",
+                    "ghfast.top"
+                ],
+    "quark":  "https://pan.quark.cn/s/e5cd2a0a9d48"
 }
