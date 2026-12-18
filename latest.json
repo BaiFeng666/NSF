@@ -1,24 +1,24 @@
 {
-  "version": "1.0.3",
-  "tag": "v1.0.3",
+  "version": "1.0.4",
+  "tag": "v1.0.4",
   "date": "2026-12-18",
-  "notes": "1.0.3更新内容:\n\n大更新完毕\n\n全员排位积分一次性重置为 1000 分\n排位新增「超影」段位，每个小段间隔 100 分\n上忍 1600 分起采用三局两胜\n\n重做排名战大厅与阵容编辑界面\n阵容支持更换队员、调整站位和让队员下场\n更新匹配搜索、计时和取消动画\n排位榜同步显示玩家当前的昵称和头像\n\n改版对局载入页和网络状态指示\n优化选舞台、忍者仓库和个人资料界面\n修复大厅公屏和房间聊天发送失败的问题\r\n",
+  "notes": "1.0.4更新内容:\n\n针对喜欢打人机的玩家进行的一次升级\n人机ai能力提升，现在分为简单、普通、困难三档\n新增爬塔模式，层数不限，越往上电脑越强 \n新增爬塔排行榜，同层按通关用时排名  \n每日爬塔最多可领 600 激战币，在每日任务领取  \n\n注册时可填写邀请码，双方各得 1000 激战币  \n\n本地人机新增简单、普通、困难三档  \n电脑会根据战况使用援护、换人接连段和反击  \n主页可编辑默认阵容，排位、房间和爬塔共用  \n训练场和本地对战移入对战模式选择  \n\n可从排行榜、战绩、公屏和房间查看玩家资料  \n优化排位阵容预览、菜单布局和按钮显示\r\n",
   "zip": {
-    "name": "NarutoStormFierce-1.0.3-win64.zip",
-    "size": 152411322,
-    "url": "https://github.com/BaiFeng666/NSF/releases/download/v1.0.3/NarutoStormFierce-1.0.3-win64.zip"
+    "name": "NarutoStormFierce-1.0.4-win64.zip",
+    "size": 152495184,
+    "url": "https://github.com/BaiFeng666/NSF/releases/download/v1.0.4/NarutoStormFierce-1.0.4-win64.zip"
   },
   "android": {
-    "version": "1.0.3",
-    "name": "NarutoStormFierce-1.0.3-android.apk",
-    "size": 154345968,
-    "url": "https://github.com/BaiFeng666/NSF/releases/download/v1.0.3/NarutoStormFierce-1.0.3-android.apk",
+    "version": "1.0.4",
+    "name": "NarutoStormFierce-1.0.4-android.apk",
+    "size": 154446668,
+    "url": "https://github.com/BaiFeng666/NSF/releases/download/v1.0.4/NarutoStormFierce-1.0.4-android.apk",
     "date": "2026-12-18"
   },
-  "release_url": "https://github.com/BaiFeng666/NSF/releases/tag/v1.0.3",
+  "release_url": "https://github.com/BaiFeng666/NSF/releases/tag/v1.0.4",
   "update": {
-    "windows": "1.0.3",
-    "android": "1.0.3"
+    "windows": "1.0.4",
+    "android": "1.0.4"
   },
   "mirrors": [
     "dl.narutofierce.top",
