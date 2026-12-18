@@ -1,32 +1,32 @@
 {
-    "version":  "1.0.2",
-    "tag":  "v1.0.2",
-    "date":  "2026-12-18",
-    "notes":  "《究极风暴：激战》大型版本更新\n\n希望在保留究极风暴系列格斗乐趣的基础上，让游戏拥有更加丰富的玩法和更长久的可玩性。\n\n过去，玩家可以直接使用所有忍者，但随着游戏时间的增加，大家往往会固定使用自己熟悉的强势角色，许多拥有独特机制和战斗风格的冷门忍者，很少有机会登上对战舞台。同时，除了胜负与段位之外，玩家也缺少一些能够长期追求的目标。\n\n本次更新中加入了忍者招募、忍者仓库、角色升星、日常任务等全新的养成玩法。\n\n我们希望通过这些改动：\n- 提高养成乐趣：让每一次招募、每一次升星、每一名新忍者的解锁，都能带来成长与收集的成就感。\n- 提高 PVP 对战兴趣：让每一场排位对战都有实际收获，即使输掉比赛，也能获得奖励，逐步培养自己喜欢的忍者。\n- 给更多冷门忍者出场的机会：鼓励大家尝试平时不会使用的角色，发掘不同忍者的机制、连招与阵容搭配。\n- 丰富对战环境：减少阵容同质化，让玩家在不同的养成阶段体验更多样的战术与对局。\n- 增强长期可玩性：让收集忍者、培养阵容、研究打法和挑战更高段位成为可以持续追求的目标。\n我们也十分重视格斗游戏本身的竞技性。因此，所有忍者均采用相同的抽取概率，不设置稀有度划分。星级仅影响小队之间的伤害倍率，不改变忍者的攻击速度、生命值、招式性能及操作机制。房间对战也可以统一双方星级，供喜欢公平竞技的玩家使用。\n\n未来，我们会根据大家的实际对战体验与反馈，持续调整忍者获取效率、养成节奏、星级收益以及角色平衡。\n\n希望这次更新，能让大家重新发现不同忍者的魅力，在收集与成长的过程中，找到更多属于自己的格斗乐趣。\n战斗机制调整与平衡性优化\n瞬间觉醒调整\n- 取消瞬间觉醒的 50 点查克拉上限开启限制。\n- 提高波风水门瞬间觉醒期间的查克拉上限消耗速度。\n- 提高重粒子模式鸣人瞬间觉醒期间的查克拉上限消耗速度。\n本次调整旨在提高瞬间觉醒的使用灵活性，让玩家在资源较少时依然拥有更多战术选择。同时，针对部分瞬间觉醒收益较高的忍者，提高其持续使用的资源消耗，使觉醒的开启时机、持续时间与主动解除更加考验玩家的判断。\n其他战斗调整\n- 永恒万花筒佐助新增可选忍术「天照骨架」，消耗 10 点查克拉。\n- 调整白面具虚化与完美虚化机制。\n- 调整连段换人追击机制。\n- 修复重粒子模式鸣人的受击及镜头异常。\n- 修复部分觉醒状态下的忍术受击与解除异常。\n- 修复部分角色换装后受击判定丢失的问题。\n- 修复金式奥义远景镜头抖动。\n- 修复部分佐助忍术的锁定与状态异常。\n- 优化训练场木人行为及部分角色特效表现。\n关于养成系统的补充说明\n\n本次更新后，新老玩家首次建立忍者仓库均可获得 2000 激战币，相当于招募 20 次。每日通过登录与排位对战还可获得最多 800 激战币。\n\n希望每一位玩家都有机会培养自己喜欢的忍者，也希望那些曾经被忽略的忍者，能够在大家手中展现出意想不到的实力。",
-    "zip":  {
-                "name":  "NarutoStormFierce-1.0.2-win64.zip",
-                "size":  152275590,
-                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.2/NarutoStormFierce-1.0.2-win64.zip"
-            },
-    "android":  {
-                    "version":  "1.0.2",
-                    "name":  "NarutoStormFierce-1.0.2-android.apk",
-                    "size":  154178087,
-                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.2/NarutoStormFierce-1.0.2-android.apk",
-                    "date":  "2026-12-18"
-                },
-    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v1.0.2",
-    "update":  {
-                   "windows":  "1.0.2",
-                   "android":  "1.0.2"
-               },
-    "mirrors":  [
-                    "dl.narutofierce.top",
-                    "gh-proxy.com",
-                    "gh.monlor.com",
-                    "fastgit.cc",
-                    "cdn.akaere.online",
-                    "ghfast.top"
-                ],
-    "quark":  "https://pan.quark.cn/s/e5cd2a0a9d48"
+  "version": "1.0.3",
+  "tag": "v1.0.3",
+  "date": "2026-12-18",
+  "notes": "1.0.3更新内容:\n\n大更新完毕\n\n全员排位积分一次性重置为 1000 分\n排位新增「超影」段位，每个小段间隔 100 分\n上忍 1600 分起采用三局两胜\n\n重做排名战大厅与阵容编辑界面\n阵容支持更换队员、调整站位和让队员下场\n更新匹配搜索、计时和取消动画\n排位榜同步显示玩家当前的昵称和头像\n\n改版对局载入页和网络状态指示\n优化选舞台、忍者仓库和个人资料界面\n修复大厅公屏和房间聊天发送失败的问题\r\n",
+  "zip": {
+    "name": "NarutoStormFierce-1.0.3-win64.zip",
+    "size": 152411322,
+    "url": "https://github.com/BaiFeng666/NSF/releases/download/v1.0.3/NarutoStormFierce-1.0.3-win64.zip"
+  },
+  "android": {
+    "version": "1.0.3",
+    "name": "NarutoStormFierce-1.0.3-android.apk",
+    "size": 154345968,
+    "url": "https://github.com/BaiFeng666/NSF/releases/download/v1.0.3/NarutoStormFierce-1.0.3-android.apk",
+    "date": "2026-12-18"
+  },
+  "release_url": "https://github.com/BaiFeng666/NSF/releases/tag/v1.0.3",
+  "update": {
+    "windows": "1.0.3",
+    "android": "1.0.3"
+  },
+  "mirrors": [
+    "dl.narutofierce.top",
+    "gh-proxy.com",
+    "gh.monlor.com",
+    "fastgit.cc",
+    "cdn.akaere.online",
+    "ghfast.top"
+  ],
+  "quark": "https://pan.quark.cn/s/e5cd2a0a9d48"
 }
