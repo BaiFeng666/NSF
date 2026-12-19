@@ -1,24 +1,24 @@
 {
-    "version":  "1.0.6",
-    "tag":  "v1.0.6",
+    "version":  "1.0.7",
+    "tag":  "v1.0.7",
     "date":  "2026-12-19",
-    "notes":  "1.0.6更新内容:\n\n鼬新增忍术「幻术・鸦镜」，反击成功后与对手换位，分身化鸦追击\n反击飞行物换位后敌人会受到飞行物伤害，体术则只有乌鸦追击\n训练场可单独开关电脑对手使用的各项能力（例如投技、替身等）  \n修复「天照骨架」命中时的姿势和特效异常\n修复解斑等巨物撞到防御后的无姿势\n修复能连续多次蓄力觉醒\n\n新增终结谷（晴天）\n新增终结谷（雨天）\n新增终结谷（最终决战）\n排位随机舞台增至 45 张  \n\n主页新增新手指南「变强之路」\n修复邀请码奖励结算导致部分玩家无法登录的问题\n修复安卓软键盘光标定位和输入时误触菜单快捷键的问题\n改善联机昵称缺字时的显示\n游戏报错时会提示截图，方便反馈问题\r\n",
+    "notes":  "1.0.7更新内容:\n\n爬塔难度调整\n优化排位匹配时的队长推进镜头和队友站位  \n\n调整鼬「幻术・鸦镜」的换位节奏、化鸦动作和眼部特效\n补齐鼬连段中分身消失的特效\n修复即时替身短按时重复触发的问题\n修复高空绕背替身后镜头滞留的问题\n普通奥义起手时，双方援护会同步暂停\n退出瞬间觉醒时，仍依附角色的持续技能会结束，已发出的独立飞行物会保留  \n\n修复部分角色的碎衣模型和材质\n修复夕日红奥义和川木的部分特效异常\n修复重新登录后大厅聊天未读红点丢失的问题\n优化更新页进度条和提示文字的布局\r\n",
     "zip":  {
-                "name":  "NarutoStormFierce-1.0.6-win64.zip",
-                "size":  152566529,
-                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.6/NarutoStormFierce-1.0.6-win64.zip"
+                "name":  "NarutoStormFierce-1.0.7-win64.zip",
+                "size":  152587922,
+                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.7/NarutoStormFierce-1.0.7-win64.zip"
             },
     "android":  {
-                    "version":  "1.0.6",
-                    "name":  "NarutoStormFierce-1.0.6-android.apk",
-                    "size":  154531604,
-                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.6/NarutoStormFierce-1.0.6-android.apk",
+                    "version":  "1.0.7",
+                    "name":  "NarutoStormFierce-1.0.7-android.apk",
+                    "size":  154576832,
+                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.7/NarutoStormFierce-1.0.7-android.apk",
                     "date":  "2026-12-19"
                 },
-    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v1.0.6",
+    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v1.0.7",
     "update":  {
-                   "windows":  "1.0.6",
-                   "android":  "1.0.6"
+                   "windows":  "1.0.7",
+                   "android":  "1.0.7"
                },
     "mirrors":  [
                     "dl.narutofierce.top",
