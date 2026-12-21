@@ -1,24 +1,24 @@
 {
-    "version":  "1.0.7",
-    "tag":  "v1.0.7",
-    "date":  "2026-12-19",
-    "notes":  "1.0.7更新内容:\n\n爬塔难度调整\n优化排位匹配时的队长推进镜头和队友站位  \n\n调整鼬「幻术・鸦镜」的换位节奏、化鸦动作和眼部特效\n补齐鼬连段中分身消失的特效\n修复即时替身短按时重复触发的问题\n修复高空绕背替身后镜头滞留的问题\n普通奥义起手时，双方援护会同步暂停\n退出瞬间觉醒时，仍依附角色的持续技能会结束，已发出的独立飞行物会保留  \n\n修复部分角色的碎衣模型和材质\n修复夕日红奥义和川木的部分特效异常\n修复重新登录后大厅聊天未读红点丢失的问题\n优化更新页进度条和提示文字的布局\r\n",
+    "version":  "1.0.8",
+    "tag":  "v1.0.8",
+    "date":  "2026-12-21",
+    "notes":  "1.0.8更新内容:\n\n瞬间觉醒强度限制，期间无法换人或呼叫援护\n黄芪机制升级，黄芪中查克拉消耗减半，冲刺一律免前摇\n再不斩新增忍术「水遁・雾隐之术」，持续 8 秒，能够干扰敌方目标落点\n「天照骨架」改为永恒佐助的常态特殊技、特效模型优化\n桃式和飞段新增瞬间觉醒\n佐助「天手力」换位时敌方可收到敌方飞行物攻击\n重粒子鸣人觉醒投技伤害减半\n\n爬塔人机实力重构，不再是单纯属性加高，格斗水平逐渐提高百分比\n爬塔榜单重置，前20的玩家将获得激战币，前 20 名每人 2000\n爬塔重复通关也能获得奖励，每日上限仍为 600 激战币\n新增「噩梦」人机难度\n训练场可在「COM 能力」里调整电脑难度\n\n表情轮盘新增挑衅，可播放角色胜利姿势和台词\n战斗中可显示高级技巧名，术名和技巧名可分别开关\n录像支持回放双方表情，优化回放和房间观战界面\n排位提交结果后会等待服务器确认再进入结算\n修复对手先退房时战绩昵称显示异常的问题\n优化更新页的下载进度和线路选择布局\n优化大厅页面排版问题\n修复投技预约被冲刺覆盖的问题\n修复巳月任务服觉醒后模型消失\n修复六道斑求道玉在训练重置后的显示问题  \n修复破衣模型与受击动画绑定不同步导致的问题\r\n",
     "zip":  {
-                "name":  "NarutoStormFierce-1.0.7-win64.zip",
-                "size":  152587922,
-                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.7/NarutoStormFierce-1.0.7-win64.zip"
+                "name":  "NarutoStormFierce-1.0.8-win64.zip",
+                "size":  152754193,
+                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.8/NarutoStormFierce-1.0.8-win64.zip"
             },
     "android":  {
-                    "version":  "1.0.7",
-                    "name":  "NarutoStormFierce-1.0.7-android.apk",
-                    "size":  154576832,
-                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.7/NarutoStormFierce-1.0.7-android.apk",
-                    "date":  "2026-12-19"
+                    "version":  "1.0.8",
+                    "name":  "NarutoStormFierce-1.0.8-android.apk",
+                    "size":  154823344,
+                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.8/NarutoStormFierce-1.0.8-android.apk",
+                    "date":  "2026-12-21"
                 },
-    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v1.0.7",
+    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v1.0.8",
     "update":  {
-                   "windows":  "1.0.7",
-                   "android":  "1.0.7"
+                   "windows":  "1.0.8",
+                   "android":  "1.0.8"
                },
     "mirrors":  [
                     "dl.narutofierce.top",
