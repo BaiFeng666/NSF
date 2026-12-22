@@ -1,24 +1,24 @@
 {
-    "version":  "1.0.9",
-    "tag":  "v1.0.9",
+    "version":  "1.0.10",
+    "tag":  "v1.0.10",
     "date":  "2026-12-22",
-    "notes":  "1.0.9更新内容:\n\n精准防御成功取消反弹飞行物，改为恢复护盾上限的 50%\n噩梦人机对策能力提升\n\n术名和高级技巧提示默认开启，可分别关闭\n修复替身消失时本体仍然可见的问题\n修复部分飞行物动画结束后拖尾停止跟随的问题\n修复杀人蜂「雷犁热刀」的特效亮度异常  \n\n人机录像改为记录电脑的实际操作，降低回放不同步的概率\n修复本地对战重试后，前一局状态影响新录像的问题  \r\n",
+    "notes":  "1.0.10更新内容:\n\n新增「噩梦挑战」，可用预设阵容挑战随机噩梦人机队伍\n噩梦人机强度迭代 3.0\n不限制任何阵容，玩法，尽可能战胜ai吧\n排行榜可观看玩家最佳成绩的回放，换榜时按名次发放激战币  \n\n键盘新增「轻推」键，默认左 Shift，可改绑\n调整对战模式选择页，突出排位入口\n爬塔和噩梦挑战页面可直接查看排行榜\r\n",
     "zip":  {
-                "name":  "NarutoStormFierce-1.0.9-win64.zip",
-                "size":  152795432,
-                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.9/NarutoStormFierce-1.0.9-win64.zip"
+                "name":  "NarutoStormFierce-1.0.10-win64.zip",
+                "size":  152876115,
+                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.10/NarutoStormFierce-1.0.10-win64.zip"
             },
     "android":  {
-                    "version":  "1.0.9",
-                    "name":  "NarutoStormFierce-1.0.9-android.apk",
-                    "size":  154866660,
-                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.9/NarutoStormFierce-1.0.9-android.apk",
+                    "version":  "1.0.10",
+                    "name":  "NarutoStormFierce-1.0.10-android.apk",
+                    "size":  154951488,
+                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.10/NarutoStormFierce-1.0.10-android.apk",
                     "date":  "2026-12-22"
                 },
-    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v1.0.9",
+    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v1.0.10",
     "update":  {
-                   "windows":  "1.0.9",
-                   "android":  "1.0.9"
+                   "windows":  "1.0.10",
+                   "android":  "1.0.10"
                },
     "mirrors":  [
                     "dl.narutofierce.top",
