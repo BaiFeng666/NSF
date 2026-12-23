@@ -1,24 +1,24 @@
 {
-    "version":  "1.0.12",
-    "tag":  "v1.0.12",
-    "date":  "2026-12-23",
-    "notes":  "1.0.12更新内容:\n\n噩梦挑战升级至 5.0，结算 4.0 旧榜奖励并开启新榜\n即使挑战失败，只要打掉电脑体力就能上榜\n胜局优先，按剩余体力排名。败局按打掉的体力排名，同分时用时更短者优先\n排行榜仅保留前 10 名的回放\n噩梦挑战的电脑队伍移除傀儡师和远程忍者\n噩梦难度仅在噩梦挑战开放，参与挑战需更新到最新版  \n\n修复雏田部分服装在奥义中本体动作异常的问题",
+    "version":  "1.0.13",
+    "tag":  "v1.0.13",
+    "date":  "2026-12-24",
+    "notes":  "1.0.13更新内容:\n\n噩梦挑战升级至 6.0，结算 5.0 旧榜奖励并开启新榜",
     "zip":  {
-                "name":  "NarutoStormFierce-1.0.12-win64.zip",
-                "size":  153093707,
-                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.12/NarutoStormFierce-1.0.12-win64.zip"
+                "name":  "NarutoStormFierce-1.0.13-win64.zip",
+                "size":  153121454,
+                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.13/NarutoStormFierce-1.0.13-win64.zip"
             },
     "android":  {
-                    "version":  "1.0.12",
-                    "name":  "NarutoStormFierce-1.0.12-android.apk",
-                    "size":  155192984,
-                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.12/NarutoStormFierce-1.0.12-android.apk",
-                    "date":  "2026-12-23"
+                    "version":  "1.0.13",
+                    "name":  "NarutoStormFierce-1.0.13-android.apk",
+                    "size":  155219168,
+                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.13/NarutoStormFierce-1.0.13-android.apk",
+                    "date":  "2026-12-24"
                 },
-    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v1.0.12",
+    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v1.0.13",
     "update":  {
-                   "windows":  "1.0.12",
-                   "android":  "1.0.12"
+                   "windows":  "1.0.13",
+                   "android":  "1.0.13"
                },
     "mirrors":  [
                     "dl.narutofierce.top",
