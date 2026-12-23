@@ -1,24 +1,24 @@
 {
-    "version":  "1.0.11",
-    "tag":  "v1.0.11",
+    "version":  "1.0.12",
+    "tag":  "v1.0.12",
     "date":  "2026-12-23",
-    "notes":  "1.0.11更新内容:\n\n噩梦难度升级，奖励下发排行榜重置，欢迎继续挑战噩梦4.0\n新增「简单操作」模式，首次进入主页可选择标准或简单操作\n简单操作提供四项可独立开关的辅助，可在设置和训练场切换模式\n再不斩「雾隐之术」持续时间由 8 秒缩短至 6 秒，瞄准偏移半径由 3 米缩至 2 米  \n\n重做商城招募界面，新增召唤、翻牌和新忍者登场演出\n重做对战载入、排位结算和设置界面\n统一菜单操作音效，简化战斗提示横幅\n优化录像回放和房间观战界面\n修复更新下载中断提示遮挡线路切换的问题\r\n",
+    "notes":  "1.0.12更新内容:\n\n噩梦挑战升级至 5.0，结算 4.0 旧榜奖励并开启新榜\n即使挑战失败，只要打掉电脑体力就能上榜\n胜局优先，按剩余体力排名。败局按打掉的体力排名，同分时用时更短者优先\n排行榜仅保留前 10 名的回放\n噩梦挑战的电脑队伍移除傀儡师和远程忍者\n噩梦难度仅在噩梦挑战开放，参与挑战需更新到最新版  \n\n修复雏田部分服装在奥义中本体动作异常的问题",
     "zip":  {
-                "name":  "NarutoStormFierce-1.0.11-win64.zip",
-                "size":  153012654,
-                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.11/NarutoStormFierce-1.0.11-win64.zip"
+                "name":  "NarutoStormFierce-1.0.12-win64.zip",
+                "size":  153093707,
+                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.12/NarutoStormFierce-1.0.12-win64.zip"
             },
     "android":  {
-                    "version":  "1.0.11",
-                    "name":  "NarutoStormFierce-1.0.11-android.apk",
-                    "size":  155117068,
-                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.11/NarutoStormFierce-1.0.11-android.apk",
+                    "version":  "1.0.12",
+                    "name":  "NarutoStormFierce-1.0.12-android.apk",
+                    "size":  155192984,
+                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.12/NarutoStormFierce-1.0.12-android.apk",
                     "date":  "2026-12-23"
                 },
-    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v1.0.11",
+    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v1.0.12",
     "update":  {
-                   "windows":  "1.0.11",
-                   "android":  "1.0.11"
+                   "windows":  "1.0.12",
+                   "android":  "1.0.12"
                },
     "mirrors":  [
                     "dl.narutofierce.top",
