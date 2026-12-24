@@ -1,32 +1,32 @@
 {
-  "version": "1.0.14",
-  "tag": "v1.0.14",
-  "date": "2026-12-24",
-  "notes": "1.0.14更新内容:\n新增匹配模式，玩家可以随意游玩对战\n新增机制卡全段B，极难触发，需要火热的手感\n新增机制卡全段空B，极难触发，需要火热的手感\n重做「变强之路」，新增可实战练习的技巧课，包含以上技巧和演示\n欢迎大家反馈缺少了哪些技巧教程，我后续再加进去\n每课首次完成可领取激战币，根据难易度发放不同数量\n教程新增帧数表、按键记录和分步提示  \n\n噩梦挑战结算和重置榜单，简单迭代\n房间新增「连战」，开启后固定前两个对战席，三人以上也可直接再战  \n\n统一降低忍术伤害\n精准防御取消回盾，成功时免除当次扣盾和破防\n替身槽开始回复前的等待时间调整为 14 秒  \n\n支持地面和空中全段卡 B\n修正卡空忍输入顺序和黄芪第二轮援护追踪\n修复部分界面和观战铭牌文字过早显示省略号",
-  "zip": {
-    "name": "NarutoStormFierce-1.0.14-win64.zip",
-    "size": 153296069,
-    "url": "https://github.com/BaiFeng666/NSF/releases/download/v1.0.14/NarutoStormFierce-1.0.14-win64.zip"
-  },
-  "android": {
-    "version": "1.0.14",
-    "name": "NarutoStormFierce-1.0.14-android.apk",
-    "size": 155421216,
-    "url": "https://github.com/BaiFeng666/NSF/releases/download/v1.0.14/NarutoStormFierce-1.0.14-android.apk",
-    "date": "2026-12-24"
-  },
-  "release_url": "https://github.com/BaiFeng666/NSF/releases/tag/v1.0.14",
-  "update": {
-    "windows": "1.0.14",
-    "android": "1.0.14"
-  },
-  "mirrors": [
-    "dl.narutofierce.top",
-    "gh-proxy.com",
-    "gh.monlor.com",
-    "fastgit.cc",
-    "cdn.akaere.online",
-    "ghfast.top"
-  ],
-  "quark": "https://pan.quark.cn/s/e5cd2a0a9d48"
+    "version":  "1.0.15",
+    "tag":  "v1.0.15",
+    "date":  "2026-12-24",
+    "notes":  "1.0.15更新内容:\n新增匹配模式，玩家可以随意游玩对战\n新增机制卡全段B，极难触发，需要火热的手感\n新增机制卡全段空B，极难触发，需要火热的手感\n重做「变强之路」，新增可实战练习的技巧课，包含以上技巧和演示\n欢迎大家反馈缺少了哪些技巧教程，我后续再加进去\n每课首次完成可领取激战币，根据难易度发放不同数量\n教程新增帧数表、按键记录和分步提示  \n\n噩梦挑战结算和重置榜单，简单迭代\n房间新增「连战」，开启后固定前两个对战席，三人以上也可直接再战  \n\n统一降低忍术伤害\n精准防御取消回盾，成功时免除当次扣盾和破防\n替身槽开始回复前的等待时间调整为 14 秒  \n\n支持地面和空中全段卡 B\n修正卡空忍输入顺序和黄芪第二轮援护追踪\n修复部分界面和观战铭牌文字过早显示省略号",
+    "zip":  {
+                "name":  "NarutoStormFierce-1.0.15-win64.zip",
+                "size":  153297983,
+                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.15/NarutoStormFierce-1.0.15-win64.zip"
+            },
+    "android":  {
+                    "version":  "1.0.15",
+                    "name":  "NarutoStormFierce-1.0.15-android.apk",
+                    "size":  155423520,
+                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.15/NarutoStormFierce-1.0.15-android.apk",
+                    "date":  "2026-12-24"
+                },
+    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v1.0.15",
+    "update":  {
+                   "windows":  "1.0.15",
+                   "android":  "1.0.15"
+               },
+    "mirrors":  [
+                    "dl.narutofierce.top",
+                    "gh-proxy.com",
+                    "gh.monlor.com",
+                    "fastgit.cc",
+                    "cdn.akaere.online",
+                    "ghfast.top"
+                ],
+    "quark":  "https://pan.quark.cn/s/e5cd2a0a9d48"
 }
