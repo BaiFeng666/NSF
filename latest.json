@@ -1,24 +1,24 @@
 {
-    "version":  "1.0.15",
-    "tag":  "v1.0.15",
-    "date":  "2026-12-24",
-    "notes":  "1.0.15更新内容:\n新增匹配模式，玩家可以随意游玩对战\n新增机制卡全段B，极难触发，需要火热的手感\n新增机制卡全段空B，极难触发，需要火热的手感\n重做「变强之路」，新增可实战练习的技巧课，包含以上技巧和演示\n欢迎大家反馈缺少了哪些技巧教程，我后续再加进去\n每课首次完成可领取激战币，根据难易度发放不同数量\n教程新增帧数表、按键记录和分步提示  \n\n噩梦挑战结算和重置榜单，简单迭代\n房间新增「连战」，开启后固定前两个对战席，三人以上也可直接再战  \n\n统一降低忍术伤害\n精准防御取消回盾，成功时免除当次扣盾和破防\n替身槽开始回复前的等待时间调整为 14 秒  \n\n支持地面和空中全段卡 B\n修正卡空忍输入顺序和黄芪第二轮援护追踪\n修复部分界面和观战铭牌文字过早显示省略号",
+    "version":  "1.0.16",
+    "tag":  "v1.0.16",
+    "date":  "2026-12-25",
+    "notes":  "宇智波带土特殊技重做虚化\n完美虚化后可使用yx瞬移到敌人前方释放刃具攻击，yb可以瞬移到敌人后方释放暴风乱舞，完美虚化下可以长短按b或者x进行位移抓、空中落地抓，长按虚抓、短按实抓，虚抓可接虚抓或者实抓，实抓后不可继续接，最多连续抓5次\n疾风传鹿丸新增忍术「影子模仿术」，发出影子尝试控制敌人，接触到敌人后可以控制5秒（援助下仅可硬控2秒），控制敌人后可以做出任何行为，可以尝试消耗敌方资源\n六道鸣人的求道玉射程加倍，可摧毁接触到的敌方飞行物\n三船特殊技上挑斩可反弹飞行物\n佩恩特殊技统一改为螃蟹喷水\n噩梦挑战结算重置榜单并进行简单迭代（做机制没时间加强噩梦人机）\n\n两个忍术槽可选择同一个忍术，房间和排位均支持\n选人头像栏可展开为多列网格\n「变强之路」新增卡跳冲教程，首通奖励 500 激战币\n修复卡空忍和卡空镖教程直接命中时漏判的问题\n\n修复投技等双人演出被残留攻击干扰的问题\n降低战斗音效内存占用，优化角色加载和特效渲染\n",
     "zip":  {
-                "name":  "NarutoStormFierce-1.0.15-win64.zip",
-                "size":  153297983,
-                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.15/NarutoStormFierce-1.0.15-win64.zip"
+                "name":  "NarutoStormFierce-1.0.16-win64.zip",
+                "size":  153400736,
+                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.16/NarutoStormFierce-1.0.16-win64.zip"
             },
     "android":  {
-                    "version":  "1.0.15",
-                    "name":  "NarutoStormFierce-1.0.15-android.apk",
-                    "size":  155423520,
-                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.15/NarutoStormFierce-1.0.15-android.apk",
-                    "date":  "2026-12-24"
+                    "version":  "1.0.16",
+                    "name":  "NarutoStormFierce-1.0.16-android.apk",
+                    "size":  155524772,
+                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.16/NarutoStormFierce-1.0.16-android.apk",
+                    "date":  "2026-12-25"
                 },
-    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v1.0.15",
+    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v1.0.16",
     "update":  {
-                   "windows":  "1.0.15",
-                   "android":  "1.0.15"
+                   "windows":  "1.0.16",
+                   "android":  "1.0.16"
                },
     "mirrors":  [
                     "dl.narutofierce.top",
