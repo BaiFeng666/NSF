@@ -1,24 +1,24 @@
 {
-    "version":  "1.0.16",
-    "tag":  "v1.0.16",
-    "date":  "2026-12-25",
-    "notes":  "宇智波带土特殊技重做虚化\n完美虚化后可使用yx瞬移到敌人前方释放刃具攻击，yb可以瞬移到敌人后方释放暴风乱舞，完美虚化下可以长短按b或者x进行位移抓、空中落地抓，长按虚抓、短按实抓，虚抓可接虚抓或者实抓，实抓后不可继续接，最多连续抓5次\n疾风传鹿丸新增忍术「影子模仿术」，发出影子尝试控制敌人，接触到敌人后可以控制5秒（援助下仅可硬控2秒），控制敌人后可以做出任何行为，可以尝试消耗敌方资源\n六道鸣人的求道玉射程加倍，可摧毁接触到的敌方飞行物\n三船特殊技上挑斩可反弹飞行物\n佩恩特殊技统一改为螃蟹喷水\n噩梦挑战结算重置榜单并进行简单迭代（做机制没时间加强噩梦人机）\n\n两个忍术槽可选择同一个忍术，房间和排位均支持\n选人头像栏可展开为多列网格\n「变强之路」新增卡跳冲教程，首通奖励 500 激战币\n修复卡空忍和卡空镖教程直接命中时漏判的问题\n\n修复投技等双人演出被残留攻击干扰的问题\n降低战斗音效内存占用，优化角色加载和特效渲染\n",
+    "version":  "1.0.17",
+    "tag":  "v1.0.17",
+    "date":  "2026-12-26",
+    "notes":  "1.0.17更新内容:\n\n优化带土神威虚抓和实抓的动作、特效与镜头\n六道鸣人的常态特殊技「求道玉」可无视防御\n修复鹿丸退出忍术或援护退场后，影子模仿术仍锁住对手的问题  \n\n断网时，本地对战可沿用最近同步的忍者、服装\n操作设置新增战斗震动开关，支持手柄和手机\n加强 Windows 更新和启动校验，防止旧程序加载新版资源",
     "zip":  {
-                "name":  "NarutoStormFierce-1.0.16-win64.zip",
-                "size":  153400736,
-                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.16/NarutoStormFierce-1.0.16-win64.zip"
+                "name":  "NarutoStormFierce-1.0.17-win64.zip",
+                "size":  153410015,
+                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.17/NarutoStormFierce-1.0.17-win64.zip"
             },
     "android":  {
-                    "version":  "1.0.16",
-                    "name":  "NarutoStormFierce-1.0.16-android.apk",
-                    "size":  155524772,
-                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.16/NarutoStormFierce-1.0.16-android.apk",
-                    "date":  "2026-12-25"
+                    "version":  "1.0.17",
+                    "name":  "NarutoStormFierce-1.0.17-android.apk",
+                    "size":  155543360,
+                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.17/NarutoStormFierce-1.0.17-android.apk",
+                    "date":  "2026-12-26"
                 },
-    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v1.0.16",
+    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v1.0.17",
     "update":  {
-                   "windows":  "1.0.16",
-                   "android":  "1.0.16"
+                   "windows":  "1.0.17",
+                   "android":  "1.0.17"
                },
     "mirrors":  [
                     "dl.narutofierce.top",
