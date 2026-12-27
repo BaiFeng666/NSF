@@ -543,6 +543,16 @@
 <script>
 (function () {
   var REPO = "BaiFeng666/NSF";
+  var RELEASES = "https://github.com/" + REPO + "/releases/";
+
+  // 发布脚本只写本仓库的 GitHub Release 链接。直链和镜像共用校验后的地址。
+  function releaseLink(value, kind) {
+    if (typeof value !== "string" || value.indexOf(RELEASES) !== 0) return "";
+    var path = value.slice(RELEASES.length);
+    if (kind === "tag") return /^tag\/v[0-9]+\.[0-9]+\.[0-9]+$/.test(path) ? value : "";
+    if (!/^download\/v[0-9]+\.[0-9]+\.[0-9]+\/[a-zA-Z0-9_.-]+$/.test(path)) return "";
+    return path.endsWith(kind) ? value : "";
+  }
   function $(id) { return document.getElementById(id); }
   function mb(n) { return (n / 1048576).toFixed(0) + " MB"; }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
@@ -554,7 +564,18 @@
       var n = q.getAttribute("data-qq"), c = q.querySelector(".qq-c");
       function ok() { if (c) { c.textContent = "已复制 ✓"; setTimeout(function () { c.textContent = "点击复制"; }, 1800); } }
       if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(n).then(ok, function () { if (c) c.textContent = "请手动复制"; });
-      else { var t = document.createElement("textarea"); t.value = n; document.body.appendChild(t); t.select(); try { document.execCommand("copy"); ok(); } catch (e) {} document.body.removeChild(t); }
+      else {
+        var t = document.createElement("textarea");
+        t.value = n;
+        document.body.appendChild(t);
+        t.select();
+        var copied = false;
+        try { copied = document.execCommand("copy"); }
+        catch (error) { copied = false; }
+        document.body.removeChild(t);
+        if (copied) ok();
+        else if (c) c.textContent = "请手动复制";
+      }
     }
     q.addEventListener("click", copy);
     q.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); copy(); } });
@@ -586,17 +607,19 @@
     if (info.date) $("ver-date").textContent = info.date;
     if (info.zip) $("ver-size").textContent = mb(info.zip.size);
     var btn = $("dl-full");
-    btn.href = info.zip ? info.zip.url : info.release_url;
+    var zipUrl = releaseLink(info.zip && info.zip.url, ".zip");
+    btn.href = zipUrl || releaseLink(info.release_url, "tag") || RELEASES + "latest";
     btn.removeAttribute("aria-disabled");
-    renderMirrors(info.zip ? info.zip.url : "", "mirrors", "mirror-list");
+    renderMirrors(zipUrl, "mirrors", "mirror-list");
     var android = info.android;
-    if (android && android.url) {
-      var a = $("dl-apk"); a.href = android.url; a.removeAttribute("aria-disabled");
+    var apkUrl = releaseLink(android && android.url, ".apk");
+    if (apkUrl) {
+      var a = $("dl-apk"); a.href = apkUrl; a.removeAttribute("aria-disabled");
       $("android-ver").textContent = android.version ? "v" + String(android.version).replace(/^v/i, "") : "—";
       $("android-status").textContent = "最新安卓版本";
       $("android-size").textContent = android.size ? mb(android.size) : "—";
       $("android-date").textContent = android.date || info.date || "—";
-      renderMirrors(android.url, "android-mirrors", "android-mirror-list");
+      renderMirrors(apkUrl, "android-mirrors", "android-mirror-list");
     } else {
       $("android-ver").textContent = "—";
       $("android-status").textContent = "暂未提供 APK";

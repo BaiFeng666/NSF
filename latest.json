@@ -1,32 +1,32 @@
 {
-    "version":  "1.0.17",
-    "tag":  "v1.0.17",
-    "date":  "2026-12-26",
-    "notes":  "1.0.17更新内容:\n\n优化带土神威虚抓和实抓的动作、特效与镜头\n六道鸣人的常态特殊技「求道玉」可无视防御\n修复鹿丸退出忍术或援护退场后，影子模仿术仍锁住对手的问题  \n\n断网时，本地对战可沿用最近同步的忍者、服装\n操作设置新增战斗震动开关，支持手柄和手机\n加强 Windows 更新和启动校验，防止旧程序加载新版资源",
-    "zip":  {
-                "name":  "NarutoStormFierce-1.0.17-win64.zip",
-                "size":  153410015,
-                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.17/NarutoStormFierce-1.0.17-win64.zip"
-            },
-    "android":  {
-                    "version":  "1.0.17",
-                    "name":  "NarutoStormFierce-1.0.17-android.apk",
-                    "size":  155543360,
-                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.17/NarutoStormFierce-1.0.17-android.apk",
-                    "date":  "2026-12-26"
-                },
-    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v1.0.17",
-    "update":  {
-                   "windows":  "1.0.17",
-                   "android":  "1.0.17"
-               },
-    "mirrors":  [
-                    "dl.narutofierce.top",
-                    "gh-proxy.com",
-                    "gh.monlor.com",
-                    "fastgit.cc",
-                    "cdn.akaere.online",
-                    "ghfast.top"
-                ],
-    "quark":  "https://pan.quark.cn/s/e5cd2a0a9d48"
+  "version": "1.0.18",
+  "tag": "v1.0.18",
+  "date": "2026-12-27",
+  "notes": "1.0.18更新内容:\n\n新增专属阵容合体奥义（可以多测试不知道是否有 bug）\n选人时可预览可用的合体奥义、搭档和缺员，支持本地对战和房间\n出战配置可选择奥义终结图，并预览图片、试听台词\n新增独立选人角色「漩涡雏田（BORUTO）」  \n半藏特殊技加强\n新增 21 张对战舞台，排位随机舞台增至 66 张\n重做主页角色入场、镜头和场景天气\n噩梦挑战结算重置，小迭代升级\n修复全段卡 B 中替身绕背目标和脱身后再次被锁的问题\n修复卡跳冲在同拍起跳或冲刺时漏判的问题\n修复部分奥义分屏错位、换装后手部判定异常和战斗音效停播问题",
+  "zip": {
+    "name": "NarutoStormFierce-1.0.18-win64.zip",
+    "size": 153735187,
+    "url": "https://github.com/BaiFeng666/NSF/releases/download/v1.0.18/NarutoStormFierce-1.0.18-win64.zip"
+  },
+  "android": {
+    "version": "1.0.18",
+    "name": "NarutoStormFierce-1.0.18-android.apk",
+    "size": 156056644,
+    "url": "https://github.com/BaiFeng666/NSF/releases/download/v1.0.18/NarutoStormFierce-1.0.18-android.apk",
+    "date": "2026-12-27"
+  },
+  "release_url": "https://github.com/BaiFeng666/NSF/releases/tag/v1.0.18",
+  "update": {
+    "windows": "1.0.18",
+    "android": "1.0.18"
+  },
+  "mirrors": [
+    "dl.narutofierce.top",
+    "gh-proxy.com",
+    "gh.monlor.com",
+    "fastgit.cc",
+    "cdn.akaere.online",
+    "ghfast.top"
+  ],
+  "quark": "https://pan.quark.cn/s/e5cd2a0a9d48"
 }
