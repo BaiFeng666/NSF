@@ -1,24 +1,24 @@
 {
-    "version":  "1.0.19",
-    "tag":  "v1.0.19",
+    "version":  "1.0.20",
+    "tag":  "v1.0.20",
     "date":  "2026-12-27",
-    "notes":  "1.0.19更新内容:\n\n调整援护和卡忍的伤害倍率，飞行物生成后保留当时的倍率\n修正普通踉跄的提前恢复判定\n修复疾风传牙的觉醒忍术被打断后，赤丸无法恢复控制或显示的问题\n修正同伴倒地后的起身时机  \n\n修复部分合体奥义切入时的眼部、护额和附属模型显示\n修复分屏奥义出现终结图时，画面未恢复全屏的问题\n修正部分舞台护栏破裂特效的位置\n修复匹配断线时取消排队可能报错的问题",
+    "notes":  "1.0.20更新内容:\n\n噩梦挑战升级至 10.0，结算 9.0 旧榜奖励并开启新榜\n击杀获胜优先上榜，按剩余倒计时排名\n未击杀的对局按对电脑造成的伤害排名，同分比较自身剩余体力  \n\n调整佩恩、长门和佐助的神罗天征判定、伤害与取消时机\n调整半藏特殊技的出手和收招时机\n巳月瞬觉每秒消耗 5 点查克拉上限，重粒子鸣人降至 3 点\n跳防受击后无法投普通手里剑",
     "zip":  {
-                "name":  "NarutoStormFierce-1.0.19-win64.zip",
-                "size":  153730936,
-                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.19/NarutoStormFierce-1.0.19-win64.zip"
+                "name":  "NarutoStormFierce-1.0.20-win64.zip",
+                "size":  153802642,
+                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.20/NarutoStormFierce-1.0.20-win64.zip"
             },
     "android":  {
-                    "version":  "1.0.19",
-                    "name":  "NarutoStormFierce-1.0.19-android.apk",
-                    "size":  156072552,
-                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.19/NarutoStormFierce-1.0.19-android.apk",
+                    "version":  "1.0.20",
+                    "name":  "NarutoStormFierce-1.0.20-android.apk",
+                    "size":  156166976,
+                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.20/NarutoStormFierce-1.0.20-android.apk",
                     "date":  "2026-12-27"
                 },
-    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v1.0.19",
+    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v1.0.20",
     "update":  {
-                   "windows":  "1.0.19",
-                   "android":  "1.0.19"
+                   "windows":  "1.0.20",
+                   "android":  "1.0.20"
                },
     "mirrors":  [
                     "dl.narutofierce.top",
