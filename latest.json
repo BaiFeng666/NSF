@@ -1,24 +1,24 @@
 {
-    "version":  "1.0.20",
-    "tag":  "v1.0.20",
-    "date":  "2026-12-27",
-    "notes":  "1.0.20更新内容:\n\n噩梦挑战升级至 10.0，结算 9.0 旧榜奖励并开启新榜\n击杀获胜优先上榜，按剩余倒计时排名\n未击杀的对局按对电脑造成的伤害排名，同分比较自身剩余体力  \n\n调整佩恩、长门和佐助的神罗天征判定、伤害与取消时机\n调整半藏特殊技的出手和收招时机\n巳月瞬觉每秒消耗 5 点查克拉上限，重粒子鸣人降至 3 点\n跳防受击后无法投普通手里剑",
+    "version":  "1.0.21",
+    "tag":  "v1.0.21",
+    "date":  "2026-12-28",
+    "notes":  "1.0.21更新内容:\n\n少年鸣人新增忍术「影分身・学艺不精」  \n影分身随机使用五种战斗方式，有 20% 概率倒戈攻击本体  \n新增原创舞台「樱花坡道口」  \n\n噩梦挑战排行榜结算并重置、迭代\n修正卡 B 时替身绕背的目标判定  \n修复一式觉醒吸收强化异常  \n修复慈弦觉醒投技无法消除飞行物并恢复查克拉的问题  \n修复合体奥义结束后援护角色颜色异常  \n\n优化提高战斗加载速度和渲染性能  \n优化带土神威虚实擒的动作和特效  \n修复部分战斗音效停止播放的问题  \r\n",
     "zip":  {
-                "name":  "NarutoStormFierce-1.0.20-win64.zip",
-                "size":  153802642,
-                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.20/NarutoStormFierce-1.0.20-win64.zip"
+                "name":  "NarutoStormFierce-1.0.21-win64.zip",
+                "size":  161444620,
+                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.21/NarutoStormFierce-1.0.21-win64.zip"
             },
     "android":  {
-                    "version":  "1.0.20",
-                    "name":  "NarutoStormFierce-1.0.20-android.apk",
-                    "size":  156166976,
-                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.20/NarutoStormFierce-1.0.20-android.apk",
-                    "date":  "2026-12-27"
+                    "version":  "1.0.21",
+                    "name":  "NarutoStormFierce-1.0.21-android.apk",
+                    "size":  163807445,
+                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.21/NarutoStormFierce-1.0.21-android.apk",
+                    "date":  "2026-12-28"
                 },
-    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v1.0.20",
+    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v1.0.21",
     "update":  {
-                   "windows":  "1.0.20",
-                   "android":  "1.0.20"
+                   "windows":  "1.0.21",
+                   "android":  "1.0.21"
                },
     "mirrors":  [
                     "dl.narutofierce.top",
