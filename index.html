@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>究极风暴：激战 · Naruto Storm Fierce</title>
-<meta name="description" content="究极风暴：激战是一款独立开发的粉丝向格斗对战游戏。Windows 和 Android 版本均从项目源码构建，原生运行，无需模拟器。支持 P2P 直连与国内服务器中继，双平台免费下载。">
+<meta name="description" content="究极风暴：激战是一款独立开发的粉丝向格斗对战游戏。Windows 与安卓可跨平台联机，支持排位赛、普通匹配、房间观战、本地对战、训练场、爬塔和噩梦挑战。双平台免费下载。">
 <meta name="theme-color" content="#f4f1ea">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 2l8 14 16-4-4 16 12 8-12 8 4 16-16-4-8 14-8-14-16 4 4-16L0 36l12-8-4-16 16 4z' fill='%23e8241a' stroke='%23111' stroke-width='3' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='32' r='8' fill='%23111'/%3E%3C/svg%3E">
 <style>
@@ -121,9 +121,6 @@
   .mech:nth-child(even) .ico{background:var(--ink)}
   .mech h3{margin:0 0 8px;font-size:1.18rem;font-weight:900;font-style:italic}
   .mech p{margin:0;color:var(--dim);font-size:.95rem;font-weight:500}
-  .mech.more{background:var(--ink);color:var(--white)}
-  .mech.more p{color:#ddd}
-  .mech.more .ico{background:var(--red)}
 
   /* 联机 */
   .net{display:grid;grid-template-columns:1.1fr 1fr;gap:26px;align-items:stretch}
@@ -143,20 +140,16 @@
   .quote blockquote::before{content:"“";display:block;font-size:4.6rem;line-height:.6;color:var(--red);font-family:Georgia,serif;margin-bottom:10px;-webkit-text-stroke:2px var(--white)}
   .quote cite{display:block;margin-top:16px;color:var(--red2);font-style:italic;font-size:.9rem;font-weight:900;letter-spacing:.1em}
 
-  /* 路线图 */
+  /* 对战模式 */
   .roadmap{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
   @media(max-width:880px){.roadmap{grid-template-columns:1fr}}
   .rm .tag{display:inline-block;font-size:.78rem;font-weight:900;padding:3px 14px;margin-bottom:14px;border:3px solid var(--ink);transform:skew(-12deg);background:var(--white)}
   .rm.now .tag{background:var(--red);color:var(--white)}
-  .rm.next .tag{background:var(--ink);color:var(--white)}
   .rm h3{margin:0 0 10px;font-size:1.2rem;font-weight:900;font-style:italic}
   .rm ul{margin:0;padding:0;list-style:none}
   .rm li{position:relative;padding-left:24px;color:var(--dim);font-size:.95rem;margin:6px 0;font-weight:600}
   .rm li::before{content:"";position:absolute;left:3px;top:.6em;width:9px;height:9px;background:var(--ink);transform:rotate(45deg)}
   .rm.now li::before{background:var(--red)}
-  .rm.later{background:repeating-linear-gradient(45deg,var(--white) 0 10px,#efece4 10px 20px)}
-  .bar{height:18px;border:3px solid var(--ink);background:var(--white);margin-top:20px;box-shadow:3px 3px 0 var(--ink);overflow:hidden}
-  .bar i{display:block;height:100%;width:62%;background:repeating-linear-gradient(45deg,var(--red) 0 8px,var(--red2) 8px 16px);border-right:3px solid var(--ink);animation:slide 1s linear infinite;background-size:22px 22px}
   @keyframes slide{to{background-position:22px 0}}
   .notice{margin-top:34px;display:flex;gap:12px;align-items:center;justify-content:center;font-size:.95rem;text-align:center;font-weight:700}
   .notice a{color:var(--red);border-bottom:3px solid var(--ink);font-weight:900}
@@ -230,6 +223,7 @@
   footer{background:var(--ink);color:var(--white);border-top:6px solid var(--red);padding:40px 0 56px;margin-top:40px}
   footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
   footer p{margin:0;color:#c9c5ba;font-size:.85rem;max-width:560px}
+  footer p + p{margin-top:10px}
   footer .links{display:flex;flex-wrap:wrap;gap:14px}
   footer .btn{box-shadow:4px 4px 0 var(--red);border-color:var(--white)}
 
@@ -254,7 +248,7 @@
       <a href="#features">特色</a>
       <a href="#mechanics">机制</a>
       <a href="#online">联机</a>
-      <a href="#roadmap">进度</a>
+      <a href="#roadmap">模式</a>
       <a href="#changelog">更新日志</a>
       <a class="nav-cta" href="#download">下载</a>
     </div>
@@ -263,16 +257,16 @@
 
 <header class="hero" id="top">
   <div class="wrap">
-    <span class="pill"><span class="dot"></span><b id="hero-ver">早期测试版</b><span>持续更新中 · 免费</span></span>
+    <span class="pill"><span class="dot"></span><b id="hero-ver">双平台</b><span>持续更新中 · 免费</span></span>
     <h1><span class="grad">究极风暴：激战</span></h1>
     <div class="en">NARUTO STORM FIERCE</div>
-    <p class="lead">独立开发的粉丝向游戏，专注<strong>纯粹的格斗对战</strong>。<br>Windows 和 Android 均从项目源码构建，原生运行，无需模拟器。</p>
+    <p class="lead">组建<strong>三人小队</strong>，自选忍术，换人接招。<br>Windows 与安卓可以跨平台对战，无需模拟器。</p>
     <div class="hero-cta">
       <a class="btn btn-primary" href="https://pan.quark.cn/s/e5cd2a0a9d48" rel="noopener" data-quark>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>
-        免费下载
+        夸克免费下载
       </a>
-      <a class="btn btn-ghost" href="#features">了解特色</a>
+      <a class="btn btn-ghost" href="#download">安装指南与 GitHub 下载</a>
     </div>
     <div class="hero-meta"><span>Windows PC / Android</span><span id="hero-size">双平台免费下载</span><span>键盘 · 手柄 · 触屏</span></div>
     <div class="hero-community">
@@ -288,29 +282,29 @@
     <div class="wrap">
       <div class="sec-head reveal">
         <span class="eyebrow">Why NSF</span>
-        <h2>只留下最爽的那部分</h2>
-        <p>战斗系统独立开发，针对 PC 和手机优化画面渲染与特效，减少交战时的性能开销。</p>
+        <h2>选好阵容，随时开战</h2>
+        <p>在主页编辑默认阵容，打排位、开房切磋或挑战电脑时都能直接用。</p>
       </div>
       <div class="features">
         <div class="card feature reveal">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0114 0M1.42 9a16 16 0 0121.16 0M8.53 16.11a6 6 0 016.95 0M12 20h.01"/></svg></div>
-          <h3>P2P 直连 + 中继兜底</h3>
-          <p>优先 P2P 直连，延迟最低；直连失败时才自动切换国内服务器中继，保证能打。</p>
+          <h3>跨平台联机</h3>
+          <p>电脑和手机玩家可以进同一间房。好友正在交手时，你也能进房观战。</p>
         </div>
         <div class="card feature reveal">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/><path d="M3.27 6.96L12 12.01l8.73-5.05M12 22.08V12"/></svg></div>
-          <h3>PC 与安卓都能玩</h3>
-          <p>电脑上用键盘或手柄，手机上用触屏虚拟手柄。两端都在游戏内下载内容和更新，只下载有变化的部分。</p>
+          <h3>键盘、手柄与触屏</h3>
+          <p>电脑支持键盘和手柄，安卓横屏用虚拟手柄。手柄和手机都能在操作设置里开关战斗震动。</p>
         </div>
         <div class="card feature reveal">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
-          <h3>集历代之大成</h3>
-          <p>把究极风暴每一代高可玩性的操作与技巧保留下来，整合到同一个版本里。</p>
+          <h3>忍者招募与换装</h3>
+          <p>完成每日任务赚取激战币，招募喜欢的忍者。出战前可以更换服装、挑选奥义终结图，还能试听台词。</p>
         </div>
         <div class="card feature reveal">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="6"/><path d="M6 12h4M8 10v4M15 11h.01M18 13h.01"/></svg></div>
-          <h3>排名战斗已开放</h3>
-          <p>登录游戏，在主菜单进入「排名战斗」，按积分匹配实力相近的对手，争取更高段位和全服名次。</p>
+          <h3>回放与复盘</h3>
+          <p>拖动回放进度条跳到关键交锋，暂停或用 0.25 倍速慢放，看看对手在哪一拍交了替身。</p>
         </div>
       </div>
     </div>
@@ -321,34 +315,28 @@
     <div class="wrap">
       <div class="sec-head reveal">
         <span class="eyebrow">Mechanics</span>
-        <h2>不只是复刻，更多格斗机制</h2>
-        <p>在羁绊的手感之上，融合历代的精华。</p>
+        <h2>特色格斗机制</h2>
       </div>
       <div class="mechs">
         <div class="card mech reveal">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
           <h3>瞬间觉醒</h3>
-          <p>部分人物支持瞬间觉醒，关键时刻一键爆发，扭转战局。</p>
+          <p>部分忍者可以在战斗中直接觉醒。默认按键盘 F 或按下手柄左摇杆（L3）发动。</p>
         </div>
         <div class="card mech reveal">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg></div>
-          <h3>双忍术与特殊技</h3>
-          <p>放忍术时摇杆居中出第一忍术，推住方向出第二忍术，地面空中、侧跳中都能发动。快速拨一下摇杆、回中后按攻击，打出特殊技，出招中还能用手里剑取消。</p>
-        </div>
-        <div class="card mech reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6M3 6h4M3 18h4"/></svg></div>
-          <h3>更灵活的身法</h3>
-          <p>冲刺、侧跳、空中移动更自由，进退攻防的选择更多。</p>
+          <h3>双忍术自由搭配</h3>
+          <p>每名队员有两个忍术槽，也可以装同一招。按 △○ 时，方向回中用第一槽，推住方向用第二槽。呼叫援护也按方向选招。</p>
         </div>
         <div class="card mech reveal">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.6 6.4L21 9l-5 4.4L17.5 20 12 16.5 6.5 20 8 13.4 3 9l6.4-.6z"/></svg></div>
-          <h3>查克拉手里剑</h3>
-          <p>启用羁绊中被弃用的查克拉手里剑，让远程牵制多一种选择。</p>
+          <h3>特殊技与查克拉手里剑</h3>
+          <p>快速拨一下方向，回中后按攻击使出特殊技。想在远处打断对手的节奏，可以用查克拉手里剑牵制。</p>
         </div>
         <div class="card mech reveal">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5"/></svg></div>
-          <h3>最新风暴的模型与特效</h3>
-          <p>角色模型与招式特效采用风暴系列的最新版本，画面更精致。</p>
+          <h3>专属合体奥义</h3>
+          <p>在本地对战或房间选人时，查看合体奥义预览和还缺的搭档，凑齐指定阵容就能在战斗中联手出招。</p>
         </div>
         <div class="card mech reveal">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h11M10 7l5 5-5 5M18 5v14M21 8v8"/></svg></div>
@@ -360,11 +348,6 @@
           <h3>精准防御</h3>
           <p>在攻击打到身上前的一瞬间按下防御，不掉护盾，全场停顿。近战对手被弹开，飞行道具反弹回去，远程奥义直接被打消。时机很紧，按早按空会有短暂冷却。</p>
         </div>
-        <div class="card mech more reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.1 9a3 3 0 015.8 1c0 2-3 2.5-3 4M12 17h.01"/></svg></div>
-          <h3>更多格斗机制</h3>
-          <p>更多格斗机制，等你发现。</p>
-        </div>
       </div>
     </div>
   </section>
@@ -374,19 +357,19 @@
     <div class="wrap">
       <div class="sec-head reveal">
         <span class="eyebrow">Netcode</span>
-        <h2>联机，本该如此简单</h2>
-        <p>想冲段位就打排名战，想和好友切磋就开房，游戏会自动选择连接方式。</p>
+        <h2>跨平台对战，自动选线路</h2>
+        <p>双方先更新到同一版本，再进房约战或直接匹配。游戏会自动尝试直连和中继。</p>
       </div>
       <div class="net">
         <div class="net-flow reveal">
           <div class="step s1">
             <div class="n">1</div>
-            <div><h4>优先 P2P 直连</h4><p>默认先尝试双方直接连接：路径最短、延迟最低，也能降低服务器成本。</p></div>
+            <div><h4>优先 P2P 直连</h4><p>双方设备直接交换战斗输入，配合回滚同步处理网络延迟。</p></div>
           </div>
           <div class="arrow">直连失败？自动切换 ↓</div>
           <div class="step s2">
             <div class="n">2</div>
-            <div><h4>国内服务器中继（兜底）</h4><p>仅在直连失败（如 NAT 打洞不成功）时启用，通过国内中继服务器转发，确保仍能对战。</p></div>
+            <div><h4>国内服务器中继</h4><p>如果双方网络无法直连，游戏会自动尝试通过国内服务器转发对战数据。</p></div>
           </div>
         </div>
         <div class="card quote reveal">
@@ -397,30 +380,41 @@
     </div>
   </section>
 
-  <!-- 进度 -->
+  <!-- 对战模式 -->
   <section id="roadmap">
     <div class="wrap">
       <div class="sec-head reveal">
-        <span class="eyebrow">Roadmap</span>
-        <h2>开发进度</h2>
-        <p>目前处于初步开发阶段，可能遇到各种 Bug，欢迎多多反馈。</p>
+        <span class="eyebrow">Battle Modes</span>
+        <h2>今天想怎么打？</h2>
+        <p>训练场和本地对战可离线游玩。匹配、房间、爬塔和噩梦挑战需要联网。</p>
       </div>
       <div class="roadmap">
         <div class="card rm now reveal">
-          <span class="tag">● 进行中</span>
-          <h3>格斗机制打磨</h3>
-          <ul><li>完善格斗系统与手感</li><li>修复各类 Bug</li><li>联机稳定性优化</li></ul>
-          <div class="bar"><i></i></div>
+          <span class="tag">在线匹配</span>
+          <h3>冲段位，或轻松打一局</h3>
+          <ul>
+            <li><b>排位赛</b>采用三人小队轮战，胜负影响段位积分。</li>
+            <li><b>普通匹配</b>不计段位积分，适合试新阵容。</li>
+            <li>两种模式排队满 2 分钟仍未匹配到玩家时，可能由电脑补位。</li>
+          </ul>
         </div>
         <div class="card rm now reveal">
-          <span class="tag">● 已开放</span>
-          <h3>排名战斗</h3>
-          <ul><li>积分匹配与段位系统，初始积分 1000</li><li>首局起计入全服排行榜</li><li>可查看最近 20 局战绩</li></ul>
+          <span class="tag">自由对战</span>
+          <h3>自己练招，约好友切磋</h3>
+          <ul>
+            <li><b>训练场</b>可以反复练习招式和连段。</li>
+            <li><b>本地对战</b>可挑战电脑，也能双人同屏。</li>
+            <li><b>房间对战</b>共享双方已拥有的忍者，统一星级。开启连战后，前两席可以连续交手，其他人观战。</li>
+          </ul>
         </div>
         <div class="card rm now reveal">
-          <span class="tag">● 正式发布</span>
-          <h3>安卓版本上线</h3>
-          <ul><li>触屏菜单与战斗虚拟手柄</li><li>横屏与安全区适配</li><li>可调节画质与性能选项</li></ul>
+          <span class="tag">单人挑战</span>
+          <h3>挑战电脑，争夺榜首</h3>
+          <ul>
+            <li><b>爬塔</b>每过一层，对手就更强。</li>
+            <li><b>噩梦挑战</b>限时 99 秒，对手阵容和舞台随机，打出伤害就能上榜。</li>
+            <li>击倒对手的成绩优先，赢得越快排名越高。未击倒时按伤害排名，同分再比自身剩余体力。</li>
+          </ul>
         </div>
       </div>
       <div class="notice reveal">遇到问题？可加官方 QQ 交流群 <b>1135348627</b>，或<a href="https://github.com/BaiFeng666/NSF/issues" rel="noopener">到 GitHub Issues 反馈 →</a></div>
@@ -433,11 +427,11 @@
       <div class="sec-head reveal">
         <span class="eyebrow">Download</span>
         <h2>立即开战</h2>
-        <p>新版在 GitHub 首发。也可从夸克网盘下载程序和资源包。</p>
+        <p>先按设备下载 Windows ZIP 或安卓 APK。首次启动时，游戏会提示下载资源。</p>
       </div>
       <div class="card dl-main quark reveal">
         <h3>夸克网盘</h3>
-        <p>先安装新版程序。资源包（<code>.nsfpack</code>）两端通用。若新版目录提供更新包，新装请先导入文件名指定版本目录里的完整包，再导入本版更新包。已有基础资源可直接导入更新包。</p>
+        <p>游戏内下载慢？从夸克同一版本目录下载对应平台的程序和<b>完整资源包</b>（<code>.nsfpack</code>）。资源包双端通用，无需解压。启动新版游戏，点「手动下载」→「导入资源包」，选择该文件即可。</p>
         <div class="dl-actions">
           <a class="btn btn-primary" href="https://pan.quark.cn/s/e5cd2a0a9d48" rel="noopener" data-quark>夸克网盘下载</a>
         </div>
@@ -490,8 +484,8 @@
           <h3>PC 安装与更新</h3>
           <ol>
             <li>下载 ZIP 后<b>完整解压</b>到普通文件夹。</li>
-            <li>双击 <code>NarutoStormFierce.exe</code> 启动游戏。首次打开需要下载游戏资源：可在游戏内直接下载；也可点「<b>手动下载</b>」→「<b>导入资源包</b>」，选中从夸克下好的 <code>.nsfpack</code>。</li>
-            <li>有新版本时游戏内会提示，点「<b>立即更新</b>」只下载变化部分，校验后自动重启。</li>
+            <li>双击 <code>NarutoStormFierce.exe</code> 启动游戏。按提示在线下载资源，或导入已下载的完整资源包。</li>
+            <li>有新版本时游戏内会提示，点「<b>立即更新</b>」，下载并校验完成后游戏会自动重启。</li>
           </ol>
           <div class="sys">
             <div>Windows 10 / 11 64 位</div>
@@ -503,7 +497,7 @@
           <h3>安卓安装与更新</h3>
           <ol>
             <li>下载 APK，按系统提示允许浏览器安装应用。</li>
-            <li>安装后横屏启动。首次打开需要下载游戏资源：可在游戏内直接下载（建议 Wi-Fi）；也可点「<b>手动下载</b>」→「<b>导入资源包</b>」，选中从夸克下好的 <code>.nsfpack</code>。</li>
+            <li>安装后横屏启动。建议连接 Wi-Fi 下载资源，也可以导入已下载的完整资源包。</li>
             <li>有新版本时游戏内会提示，点「<b>立即更新</b>」下载后按系统提示允许安装，装好从桌面重新打开。</li>
           </ol>
           <div class="sys">
@@ -530,7 +524,10 @@
 
 <footer>
   <div class="wrap">
-    <p>究极风暴：激战（Naruto Storm Fierce）为非官方粉丝向同人作品，免费提供，与任何商业公司无关。</p>
+    <div>
+      <p>究极风暴：激战（Naruto Storm Fierce）为非官方粉丝向同人作品，免费提供，与任何商业公司无关。</p>
+      <p><strong>素材来源</strong>　游戏使用了来自《究极风暴3》《究极风暴4》《究极风暴 羁绊》、EVO 等渠道的素材，也包含项目团队自制的素材。</p>
+    </div>
     <div class="links">
       <a class="btn btn-primary" style="padding:9px 20px;font-size:.9rem" href="#top">QQ 群 1135348627</a>
       <a class="btn btn-ghost" style="padding:9px 20px;font-size:.9rem" href="https://discord.gg/q6CtQZcC5" rel="noopener">加入 Discord</a>
@@ -603,7 +600,7 @@
   function render(info) {
     $("ver-tag").textContent = info.tag || "—";
     $("ver-sub").textContent = "最新 PC 版本";
-    $("hero-ver").textContent = (info.tag || "") + " 早期测试版";
+    $("hero-ver").textContent = info.tag || "双平台";
     if (info.date) $("ver-date").textContent = info.date;
     if (info.zip) $("ver-size").textContent = mb(info.zip.size);
     var btn = $("dl-full");
@@ -625,8 +622,8 @@
       $("android-status").textContent = "暂未提供 APK";
     }
     var sizes = [];
-    if (info.zip && info.zip.size) sizes.push("PC " + mb(info.zip.size));
-    if (android && android.size) sizes.push("安卓 " + mb(android.size));
+    if (info.zip && info.zip.size) sizes.push("ZIP " + mb(info.zip.size));
+    if (android && android.size) sizes.push("APK " + mb(android.size));
     if (sizes.length) $("hero-size").textContent = sizes.join(" / ");
     if (info.notes) { var n = $("notes"); n.hidden = false; n.textContent = info.notes; }
     if (info.quark && /^https:\/\/pan\.quark\.cn\//.test(info.quark))
