@@ -1,32 +1,32 @@
 {
-    "version":  "1.0.27",
-    "tag":  "v1.0.27",
-    "date":  "2027-01-01",
-    "notes":  "1.0.27更新内容:\n\n（不要点击更新按钮，会闪退！去官网下载新的安装包覆盖安装就行）\n\n紧急修复是更新进度条触发的 UI 布局递归崩溃\r\n",
-    "zip":  {
-                "name":  "NarutoStormFierce-1.0.27-win64.zip",
-                "size":  186640632,
-                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.27/NarutoStormFierce-1.0.27-win64.zip"
-            },
-    "android":  {
-                    "version":  "1.0.27",
-                    "name":  "NarutoStormFierce-1.0.27-android.apk",
-                    "size":  209767136,
-                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.27/NarutoStormFierce-1.0.27-android.apk",
-                    "date":  "2027-01-01"
-                },
-    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v1.0.27",
-    "update":  {
-                   "windows":  "1.0.27",
-                   "android":  "1.0.27"
-               },
-    "mirrors":  [
-                    "dl.narutofierce.top",
-                    "gh-proxy.com",
-                    "gh.monlor.com",
-                    "fastgit.cc",
-                    "cdn.akaere.online",
-                    "ghfast.top"
-                ],
-    "quark":  "https://pan.quark.cn/s/e5cd2a0a9d48"
+  "version": "1.0.27",
+  "tag": "v1.0.27",
+  "date": "2027-01-01",
+  "notes": "1.0.27更新内容:\n\n（仅 1.0.26 玩家：不要点击游戏内更新按钮，会闪退！请去官网下载 1.0.27 安装包覆盖安装。其他版本可以正常使用游戏内更新。）\n\n紧急修复是更新进度条触发的 UI 布局递归崩溃",
+  "zip": {
+    "name": "NarutoStormFierce-1.0.27-win64.zip",
+    "size": 186640632,
+    "url": "https://github.com/BaiFeng666/NSF/releases/download/v1.0.27/NarutoStormFierce-1.0.27-win64.zip"
+  },
+  "android": {
+    "version": "1.0.27",
+    "name": "NarutoStormFierce-1.0.27-android.apk",
+    "size": 209767136,
+    "url": "https://github.com/BaiFeng666/NSF/releases/download/v1.0.27/NarutoStormFierce-1.0.27-android.apk",
+    "date": "2027-01-01"
+  },
+  "release_url": "https://github.com/BaiFeng666/NSF/releases/tag/v1.0.27",
+  "update": {
+    "windows": "1.0.27",
+    "android": "1.0.27"
+  },
+  "mirrors": [
+    "dl.narutofierce.top",
+    "gh-proxy.com",
+    "gh.monlor.com",
+    "fastgit.cc",
+    "cdn.akaere.online",
+    "ghfast.top"
+  ],
+  "quark": "https://pan.quark.cn/s/e5cd2a0a9d48"
 }
