@@ -1,24 +1,24 @@
 {
-    "version":  "1.0.24",
-    "tag":  "v1.0.24",
+    "version":  "1.0.25",
+    "tag":  "v1.0.25",
     "date":  "2027-01-01",
-    "notes":  "1.0.24更新内容:\n\n忍术与战斗\n\n香菱新增「医疗忍术・治愈结界」，主战和援护均可施放\n结界持续 4 秒，最多为圈内的己方队长恢复 10 点体力\n香菱被击中时，结界会中断  \n\n机械鸣人悬浮投掷改为单发追踪火箭和五发齐射\n佩恩「神罗天征・天罚」收势时，气罩消散前仍可拦截飞行物\n破面带土只有在虚化起手成功预扣查克拉上限后，才能派生虚实抓\n秽土柱间二段普攻从右脚落地时开始格挡\n秽土柱间格挡后的木遁抓取提前锁定落点，消耗提高至 30 查克拉\n修复部分飞行物奥义命中后伤害异常的问题  \n\n排位与联机\n\n移除普通匹配，原入口改为房间对战\n重新进入排位队列后，前 10 秒回避上一位真人对手\n对战模式页新增排位活跃度提示\n修复匹配房重连失效后卡在等待或结算的问题\n修复房间对战部分平局、胜负上报及终局演出异常\n优化联机回滚后的特效和画面恢复\n联机手柄震动按本机席位触发\n联机诊断日志移除玩家地址和端口  \n\n排行榜、观战与录像\n\n修复噩梦挑战和爬塔成绩偶尔漏上榜的问题\n优化挑战榜结算，补录成绩仍按原榜期发放奖励\n排位、噩梦和爬塔榜刷新失败时保留上次结果，可重新刷新\n观战丢失开战通知或部分录像数据时可自动恢复\n修复观战尾帧缺失和资源加载时提前判定超时的问题\n录像跳转支持取消和重新选择目标\n修复回拖录像后胜利镜头残留的问题  \n\n界面、性能与更新\n\n优化主页日夜切换、角色轮廓光、山雾与水面倒影\n优化对战 HUD、角色动作、特效渲染和舞台碰撞性能\n舞台或音频加载失败后可重试或返回选人\n改善安卓本地资源迁移，整理完成后再提示补下缺失文件\n改进更新空间预估、取消处理和差分失败后的整包下载进度显示\r\n",
+    "notes":  "1.0.25更新内容:\n\n忍术与战斗\n\n解斑新增可选忍术「火遁・豪火燎原」，主战和援护均可施放\n火焰落地后持续灼烧 2 秒，施术结束或换人后仍会留在原地\n止水「别天神」改为原地反击，基础伤害调整为 9 点\n「别天神」命中后对手缓慢倒地，倒地途中可用普攻追击\n修复佩恩「神罗天征・天罚」突进期间偶尔漏判普攻的问题\n普通奥义改为按当前连段累计伤害计算减伤，与连携、合体奥义一致\n修复秽土柱间等角色在觉醒中被击倒时未恢复常态模型的问题\n修复部分碎衣状态下头发动画异常的问题  \n\n界面与操作\n\n弹窗、仓库浮层和匹配成功页面新增背景模糊\n优化菜单阴影、可升星角标和更新提示动画\n修正菜单改键冲突，返回键优先于确认键\n优化超宽屏多列分屏演出，保持中间分隔位置\n优化安卓透明系统栏适配和虚拟手柄显示  \n\n性能与兼容性\n\n优化场外角色模型剔除和阴影绘制\n提前预热落地特效及部分粒子的反射网格\n改善切换音频输出设备时的播放衔接\r\n",
     "zip":  {
-                "name":  "NarutoStormFierce-1.0.24-win64.zip",
-                "size":  185017179,
-                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.24/NarutoStormFierce-1.0.24-win64.zip"
+                "name":  "NarutoStormFierce-1.0.25-win64.zip",
+                "size":  186645209,
+                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.25/NarutoStormFierce-1.0.25-win64.zip"
             },
     "android":  {
-                    "version":  "1.0.24",
-                    "name":  "NarutoStormFierce-1.0.24-android.apk",
-                    "size":  207181009,
-                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.24/NarutoStormFierce-1.0.24-android.apk",
+                    "version":  "1.0.25",
+                    "name":  "NarutoStormFierce-1.0.25-android.apk",
+                    "size":  209847077,
+                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.25/NarutoStormFierce-1.0.25-android.apk",
                     "date":  "2027-01-01"
                 },
-    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v1.0.24",
+    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v1.0.25",
     "update":  {
-                   "windows":  "1.0.24",
-                   "android":  "1.0.24"
+                   "windows":  "1.0.25",
+                   "android":  "1.0.25"
                },
     "mirrors":  [
                     "dl.narutofierce.top",
