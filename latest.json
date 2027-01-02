@@ -1,32 +1,32 @@
 {
-  "version": "1.0.27",
-  "tag": "v1.0.27",
-  "date": "2027-01-01",
-  "notes": "1.0.27更新内容:\n\n（仅 1.0.26 玩家：不要点击游戏内更新按钮，会闪退！请去官网下载 1.0.27 安装包覆盖安装。其他版本可以正常使用游戏内更新。）\n\n紧急修复是更新进度条触发的 UI 布局递归崩溃",
-  "zip": {
-    "name": "NarutoStormFierce-1.0.27-win64.zip",
-    "size": 186640632,
-    "url": "https://github.com/BaiFeng666/NSF/releases/download/v1.0.27/NarutoStormFierce-1.0.27-win64.zip"
-  },
-  "android": {
-    "version": "1.0.27",
-    "name": "NarutoStormFierce-1.0.27-android.apk",
-    "size": 209767136,
-    "url": "https://github.com/BaiFeng666/NSF/releases/download/v1.0.27/NarutoStormFierce-1.0.27-android.apk",
-    "date": "2027-01-01"
-  },
-  "release_url": "https://github.com/BaiFeng666/NSF/releases/tag/v1.0.27",
-  "update": {
-    "windows": "1.0.27",
-    "android": "1.0.27"
-  },
-  "mirrors": [
-    "dl.narutofierce.top",
-    "gh-proxy.com",
-    "gh.monlor.com",
-    "fastgit.cc",
-    "cdn.akaere.online",
-    "ghfast.top"
-  ],
-  "quark": "https://pan.quark.cn/s/e5cd2a0a9d48"
+    "version":  "1.0.28",
+    "tag":  "v1.0.28",
+    "date":  "2027-01-02",
+    "notes":  "1.0.28更新内容:\n\n排位新增「只匹配玩家」选项，可在「设置 → 网络」中开启\n修复少年佐助穿着黑装束或初期服装时，部分忍术配置下觉醒豪火球的挂点异常\n修复部分角色武器和挂件在特定动作帧出现的显示异常  \n\n群战仍在开发，本次正式版暂未开放。\r\n",
+    "zip":  {
+                "name":  "NarutoStormFierce-1.0.28-win64.zip",
+                "size":  186695447,
+                "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.28/NarutoStormFierce-1.0.28-win64.zip"
+            },
+    "android":  {
+                    "version":  "1.0.28",
+                    "name":  "NarutoStormFierce-1.0.28-android.apk",
+                    "size":  209851650,
+                    "url":  "https://github.com/BaiFeng666/NSF/releases/download/v1.0.28/NarutoStormFierce-1.0.28-android.apk",
+                    "date":  "2027-01-02"
+                },
+    "release_url":  "https://github.com/BaiFeng666/NSF/releases/tag/v1.0.28",
+    "update":  {
+                   "windows":  "1.0.28",
+                   "android":  "1.0.28"
+               },
+    "mirrors":  [
+                    "dl.narutofierce.top",
+                    "gh-proxy.com",
+                    "gh.monlor.com",
+                    "fastgit.cc",
+                    "cdn.akaere.online",
+                    "ghfast.top"
+                ],
+    "quark":  "https://pan.quark.cn/s/e5cd2a0a9d48"
 }
